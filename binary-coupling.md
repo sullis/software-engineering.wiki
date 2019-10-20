@@ -3,7 +3,7 @@
 [[my internal link|internal-ref]]
 
 * [[Taming Dependency Hell|Mike-Bryzek---Taming-Dependency-Hell]] - Mike Bryzek
-* Don't Build a Distributed Monolith - Ben Christensen
-* Microservices at HBC - Sean Sullivan
+* [[Don't Build a Distributed Monolith|Ben-Christensen---Distributed-Monolith]] - Ben Christensen
+* [[Microservices|Sean-Sullivan---Microservices]] - Sean Sullivan
 
 
