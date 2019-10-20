@@ -1,6 +1,5 @@
 **Binary coupling** is a common anti-pattern in microservice architectures.
 
-* Mike Bryzek - "Microservices and the Art of Taming the Dependency Hell Monster" (2015)
-* Ben Christensen - "Don't Build a Distributed Monolith" (2016)
+* [Taming Dependency Hell](https://github.com/sullis/software-engineering/wiki/Mike-Bryzek---Taming-Dependency-Hell) - Mike Bryzek (2015)
+* Don't Build a Distributed Monolith - Ben Christensen -  (2016)
 * Sean Sullivan - "Microservices at HBC" (2018)
-
