@@ -1,4 +1,4 @@
-"Long chains of dependencies make this hard" -- Mike Bryzek (QCon 2015)
+"How do you manage dependencies?" -- Mike Bryzek (QCon 2015)
 
 ([video](https://www.infoq.com/presentations/microservices-dependencies/))
 
