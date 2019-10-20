@@ -1,5 +1,5 @@
 
-"Don't couple systems with binary dependencies" -- Ben Christensen (2016) 
+"Don't couple systems with binary dependencies" -- Ben Christensen (January 2016) 
 
 ([video](https://www.youtube.com/watch?v=-czp0Y4Z36Y))
 
