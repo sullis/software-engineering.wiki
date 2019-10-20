@@ -18,3 +18,5 @@
 [[images/ben-christensen-distributed-monolith-2016/shared-code-good-not-always.png]]
 
 [[images/ben-christensen-distributed-monolith-2016/shared-code-not-necessarily.png]]
+
+[[images/ben-christensen-distributed-monolith-2016/contracts.png]]
