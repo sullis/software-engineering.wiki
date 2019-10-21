@@ -7,7 +7,7 @@
 
 # OWASP tools
 * [DependencyTrack](https://github.com/DependencyTrack/dependency-track)
-* [DependencyCheck](https://jeremylong.github.io/DependencyCheck/) from OWASP
+* [DependencyCheck](https://jeremylong.github.io/DependencyCheck/)
 
 # Dependency management systems
 * [Dependabot](https://github.blog/2019-01-31-keep-your-dependencies-secure-and-up-to-date-with-github-and-dependabot/)
