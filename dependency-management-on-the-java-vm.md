@@ -1,6 +1,6 @@
 
 # Build tools
-* [dependencyConvergence rule](https://maven.apache.org/enforcer/enforcer-rules/dependencyConvergence.html) in the maven-enforcer-plugin
+* [dependencyConvergence](https://maven.apache.org/enforcer/enforcer-rules/dependencyConvergence.html) rule in the maven-enforcer-plugin
 
 # Dependency management systems
 * [Dependabot](https://github.blog/2019-01-31-keep-your-dependencies-secure-and-up-to-date-with-github-and-dependabot/)
