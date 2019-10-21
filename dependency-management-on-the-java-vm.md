@@ -9,6 +9,7 @@
 * [updatebot](https://github.com/jenkins-x/updatebot)
 * [renovatebot](https://github.com/renovatebot/renovate)
 * [greenkeeper](https://greenkeeper.io)
+* [GitLab dependency scanning](https://docs.gitlab.com/ee/user/application_security/dependency_scanning/)
 
 # Advanced topics
 * [[binary coupling|binary-coupling]]
