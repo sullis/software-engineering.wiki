@@ -21,6 +21,11 @@
 * [Managing Software Dependency at Scale](https://engineering.linkedin.com/blog/2018/09/managing-software-dependency-at-scale)
 * [External library management](https://engineering.linkedin.com/blog/2017/08/external-library-management--making-continuous-delivery-reliable)
 
+# Videos
+* [Dependency Hell](https://www.youtube.com/watch?v=VNqmHJtItCs) at Netflix
+* [Taming Dependency Hell](https://www.infoq.com/presentations/microservices-dependencies/) - Mike Bryzek
+* [Scala Steward](https://www.youtube.com/watch?v=TTxy_daMPUQ) at VRBO
+
 # Related topics
 * [[binary coupling|binary-coupling]]
 
