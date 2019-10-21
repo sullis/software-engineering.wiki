@@ -1,6 +1,6 @@
+Sam Newman
 
 # Building Microservices
-Sam Newman
 1st edition (2015)
 
 "When services are loosely coupled, a change in one service should not require a change to another."
