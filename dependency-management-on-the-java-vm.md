@@ -11,6 +11,7 @@
 * [dependency](https://github.com/flowcommerce/dependency) from Flow Commerce
 * [Scala Steward](https://github.com/fthomas/scala-steward)
 * [updatebot](https://github.com/jenkins-x/updatebot)
+* [Dependency-Track](https://github.com/DependencyTrack/dependency-track)
 * [renovatebot](https://github.com/renovatebot/renovate)
 * [greenkeeper](https://greenkeeper.io)
 * [GitLab dependency scanning](https://docs.gitlab.com/ee/user/application_security/dependency_scanning/)
