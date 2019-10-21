@@ -5,6 +5,7 @@
 These presentations discuss techniques for mitigating binary coupling:
 * [[Taming Dependency Hell|Mike-Bryzek---Taming-Dependency-Hell]] - Mike Bryzek
 * [[Don't Build a Distributed Monolith|Ben-Christensen---Distributed-Monolith]] - Ben Christensen
+* [[Dependency Hell, Monorepos and beyond|abc]] - Mike McGarr
 * [[Microservices|Sean-Sullivan---Microservices-presentation-September-2018]] - Sean Sullivan
 
 # Books and articles
