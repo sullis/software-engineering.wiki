@@ -13,9 +13,10 @@
 * [greenkeeper](https://greenkeeper.io)
 * [GitLab dependency scanning](https://docs.gitlab.com/ee/user/application_security/dependency_scanning/)
 
-# Advanced topics
-* [[binary coupling|binary-coupling]]
-
 # Articles
-* TODO
+* [Managing Software Dependency at Scale](https://engineering.linkedin.com/blog/2018/09/managing-software-dependency-at-scale)
+* [External library management](https://engineering.linkedin.com/blog/2017/08/external-library-management--making-continuous-delivery-reliable)
+
+# Related topics
+* [[binary coupling|binary-coupling]]
 
