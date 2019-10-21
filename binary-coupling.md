@@ -9,5 +9,5 @@ These presentations discuss techniques for mitigating binary coupling:
 
 # Books and articles
 
-* Binary coupling is mentioned in Sam Newman's book [[Building Microservices|Sam-Newman---Building-Microservices-book]]
+* Sam Newman discusses coupling and shared libraries in his book [[Building Microservices|Sam-Newman---Building-Microservices-book]]
 
