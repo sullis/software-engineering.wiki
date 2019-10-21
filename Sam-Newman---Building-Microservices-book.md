@@ -1,5 +1,7 @@
 Sam Newman
 
+([book](http://shop.oreilly.com/product/0636920033158.do))
+
 # Building Microservices
 1st edition (2015)
 
