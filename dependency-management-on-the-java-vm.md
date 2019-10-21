@@ -1,6 +1,8 @@
 
 # Build tools
 * [dependencyConvergence](https://maven.apache.org/enforcer/enforcer-rules/dependencyConvergence.html) rule in the maven-enforcer-plugin
+* [DependencyCheck](https://jeremylong.github.io/DependencyCheck/) from OWASP
+* [sbt-updates](https://github.com/rtimush/sbt-updates)
 
 # Dependency management systems
 * [Dependabot](https://github.blog/2019-01-31-keep-your-dependencies-secure-and-up-to-date-with-github-and-dependabot/)
