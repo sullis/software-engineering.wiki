@@ -1,5 +1,6 @@
 
 # Build tools
+* [jdeps](https://docs.oracle.com/en/java/javase/11/tools/jdeps.html)
 * [dependencyConvergence](https://maven.apache.org/enforcer/enforcer-rules/dependencyConvergence.html) rule in the maven-enforcer-plugin
 * [DependencyCheck](https://jeremylong.github.io/DependencyCheck/) from OWASP
 * [sbt-updates](https://github.com/rtimush/sbt-updates)
