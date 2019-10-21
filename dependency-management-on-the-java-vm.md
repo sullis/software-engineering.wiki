@@ -3,6 +3,7 @@
 * [dependencyConvergence](https://maven.apache.org/enforcer/enforcer-rules/dependencyConvergence.html) rule in the maven-enforcer-plugin
 * [DependencyCheck](https://jeremylong.github.io/DependencyCheck/) from OWASP
 * [sbt-updates](https://github.com/rtimush/sbt-updates)
+* [Dependency Management plugin for Gradle](https://docs.spring.io/dependency-management-plugin/docs/current/reference/html/)
 
 # Dependency management systems
 * [Dependabot](https://github.blog/2019-01-31-keep-your-dependencies-secure-and-up-to-date-with-github-and-dependabot/)
