@@ -2,16 +2,18 @@
 # Build tools
 * [jdeps](https://docs.oracle.com/en/java/javase/11/tools/jdeps.html)
 * [dependencyConvergence](https://maven.apache.org/enforcer/enforcer-rules/dependencyConvergence.html) rule in the maven-enforcer-plugin
-* [DependencyCheck](https://jeremylong.github.io/DependencyCheck/) from OWASP
 * [sbt-updates](https://github.com/rtimush/sbt-updates)
 * [Dependency Management plugin for Gradle](https://docs.spring.io/dependency-management-plugin/docs/current/reference/html/)
+
+# OWASP tools
+* [DependencyTrack](https://github.com/DependencyTrack/dependency-track)
+* [DependencyCheck](https://jeremylong.github.io/DependencyCheck/) from OWASP
 
 # Dependency management systems
 * [Dependabot](https://github.blog/2019-01-31-keep-your-dependencies-secure-and-up-to-date-with-github-and-dependabot/)
 * [dependency](https://github.com/flowcommerce/dependency) from Flow Commerce
 * [Scala Steward](https://github.com/fthomas/scala-steward)
 * [updatebot](https://github.com/jenkins-x/updatebot)
-* [Dependency-Track](https://github.com/DependencyTrack/dependency-track)
 * [renovatebot](https://github.com/renovatebot/renovate)
 * [greenkeeper](https://greenkeeper.io)
 * [GitLab dependency scanning](https://docs.gitlab.com/ee/user/application_security/dependency_scanning/)
