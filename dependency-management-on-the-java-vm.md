@@ -19,6 +19,7 @@
 * [GitLab dependency scanning](https://docs.gitlab.com/ee/user/application_security/dependency_scanning/)
 
 # Articles
+* [Taming Maven transitive dependency pitfalls](http://blog.kdgregory.com/2016/04/taming-maven-transitive-dependency.html)
 * [Taming dependency hell](https://www.infoq.com/news/2015/06/taming-dependency-hell/)
 * [Managing Software Dependency at Scale](https://engineering.linkedin.com/blog/2018/09/managing-software-dependency-at-scale)
 * [External library management](https://engineering.linkedin.com/blog/2017/08/external-library-management--making-continuous-delivery-reliable)
