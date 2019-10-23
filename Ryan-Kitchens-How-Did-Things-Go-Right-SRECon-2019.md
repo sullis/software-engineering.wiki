@@ -3,7 +3,7 @@ Ryan Kitchens
 How Did Things Go Right
 April 2019
 
-[video](https://www.youtube.com/watch?v=5-2jMlsPqc8)
+([full video](https://www.youtube.com/watch?v=5-2jMlsPqc8))
 
 > "There is no root cause" -- Ryan Kitchens
 
