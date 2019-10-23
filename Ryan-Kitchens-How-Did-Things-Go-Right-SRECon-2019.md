@@ -11,7 +11,7 @@ April 2019
 
 > "multiple contributing factors" -- Ryan Kitchens
 
-[[images/ryan-kitchens-srecon-americas-2019/perfect-storm-multiple-contributing-factors.png]]
+[[[images/ryan-kitchens-srecon-americas-2019/perfect-storm-multiple-contributing-factors.png]]](https://www.youtube.com/watch?v=5-2jMlsPqc8&feature=youtu.be&t=419)
 
 > "Ask more 'how' than 'why'" -- Ryan Kitchens
 
