@@ -7,5 +7,5 @@ April 2019
 
 [[images/will-gallego-srecon-americas-2019/root-cause.png]]
 
-[[/images/will-gallego-srecon-americas-2019/five-whys-strategy.png]]
+[[images/will-gallego-srecon-americas-2019/five-whys-strategy.png]]
 
