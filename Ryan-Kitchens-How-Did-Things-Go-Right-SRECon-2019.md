@@ -17,6 +17,6 @@ April 2019
 
 [[[images/ryan-kitchens-srecon-americas-2019/ask-more-how-than-why.png]]](https://www.youtube.com/watch?v=5-2jMlsPqc8&feature=youtu.be&t=586)
 
-> "Five whys is a competitive disadvantage" -- Ryan Kitchens
+> "Five Whys is a competitive disadvantage" -- Ryan Kitchens
 
 [[[images/ryan-kitchens-srecon-americas-2019/five-whys-competitive-disadvantage.png]]](abc)
