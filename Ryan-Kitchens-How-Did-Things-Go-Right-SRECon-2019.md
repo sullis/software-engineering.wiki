@@ -15,7 +15,7 @@ April 2019
 
 > "Ask more 'how' than 'why'" -- Ryan Kitchens
 
-[[[images/ryan-kitchens-srecon-americas-2019/ask-more-how-than-why.png]]](https://www.youtube.com/watch?v=5-2jMlsPqc8&feature=youtu.be&t=585)
+[[[images/ryan-kitchens-srecon-americas-2019/ask-more-how-than-why.png]]](https://www.youtube.com/watch?v=5-2jMlsPqc8&feature=youtu.be&t=586)
 
 
 
