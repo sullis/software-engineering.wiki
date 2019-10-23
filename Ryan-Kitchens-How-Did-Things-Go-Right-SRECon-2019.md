@@ -5,9 +5,15 @@ April 2019
 
 [video](https://www.youtube.com/watch?v=5-2jMlsPqc8)
 
+> "There is no root cause" -- Ryan Kitchens
+
 [[images/ryan-kitchens-srecon-americas-2019/there-is-no-root-cause.png]]
 
+> "multiple contributing factors" -- Ryan Kitchens
+
 [[images/ryan-kitchens-srecon-americas-2019/perfect-storm-multiple-contributing-factors.png]]
+
+> "Ask more 'how' than 'why'" -- Ryan Kitchens
 
 [[images/ryan-kitchens-srecon-americas-2019/ask-more-how-than-why.png]]
 
