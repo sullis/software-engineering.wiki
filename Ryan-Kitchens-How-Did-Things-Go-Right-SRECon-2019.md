@@ -7,7 +7,7 @@ April 2019
 
 > "There is no root cause" -- Ryan Kitchens
 
-[[images/ryan-kitchens-srecon-americas-2019/there-is-no-root-cause.png]]
+[[[images/ryan-kitchens-srecon-americas-2019/there-is-no-root-cause.png]]](https://www.youtube.com/watch?v=5-2jMlsPqc8&feature=youtu.be&t=374)
 
 > "multiple contributing factors" -- Ryan Kitchens
 
