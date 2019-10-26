@@ -29,6 +29,10 @@
 * [Taming dependency hell](https://www.infoq.com/news/2015/06/taming-dependency-hell/)
 * [Managing Software Dependency at Scale](https://engineering.linkedin.com/blog/2018/09/managing-software-dependency-at-scale)
 * [External library management](https://engineering.linkedin.com/blog/2017/08/external-library-management--making-continuous-delivery-reliable)
+* [How to resolve dependency conflict out of your control](https://bryantsai.com/how-to-resolve-dependency-conflict-out-of-your-control-e75ace79e54f)
+* [Maven: Discovering Dependency Conflicts](https://blog.mafr.de/2014/08/30/maven-discovering-dependency-conflicts/)
+* [Resolving dependency conflicts in maven](https://immutables.pl/2015/03/30/resolving-dependency-conflicts-in-maven/)
+* [Gradle: managing transitive dependencies](https://docs.gradle.org/current/userguide/managing_transitive_dependencies.html)
 
 # Videos
 * [Dependency Hell](https://www.youtube.com/watch?v=VNqmHJtItCs) at Netflix
