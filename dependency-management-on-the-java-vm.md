@@ -19,6 +19,7 @@
 * [GitLab dependency scanning](https://docs.gitlab.com/ee/user/application_security/dependency_scanning/)
 
 # Articles
+* [Fight dependency hell in Maven](http://cupofjava.de/blog/2013/02/01/fight-dependency-hell-in-maven/)
 * [Solving conflicts with transitive Maven dependencies](http://timsteffens.blogspot.com/2014/05/solving-conflicts-with-transitive-maven.html)
 * [Taming Maven transitive dependency pitfalls](http://blog.kdgregory.com/2016/04/taming-maven-transitive-dependency.html)
 * [Taming dependency hell](https://www.infoq.com/news/2015/06/taming-dependency-hell/)
