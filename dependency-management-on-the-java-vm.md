@@ -24,6 +24,7 @@
 * [Solving conflicts with transitive Maven dependencies](http://timsteffens.blogspot.com/2014/05/solving-conflicts-with-transitive-maven.html)
 * [Taming Maven transitive dependency pitfalls](http://blog.kdgregory.com/2016/04/taming-maven-transitive-dependency.html)
 * [Solving Maven dependency convergence issues](https://stackoverflow.com/questions/16100315/solving-maven-dependency-convergence-issues)
+* [Dealing with Maven dependency hell](https://carlosbecker.com/posts/maven-dependency-hell/)
 * [Maven dependency hell examples](https://github.com/JoepWeijers/maven-dependency-hell)
 * [Taming dependency hell](https://www.infoq.com/news/2015/06/taming-dependency-hell/)
 * [Managing Software Dependency at Scale](https://engineering.linkedin.com/blog/2018/09/managing-software-dependency-at-scale)
