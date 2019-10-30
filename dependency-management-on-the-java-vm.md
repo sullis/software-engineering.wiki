@@ -2,6 +2,7 @@
 # Build tools
 * [jdeps](https://docs.oracle.com/en/java/javase/11/tools/jdeps.html)
 * [dependencyConvergence](https://maven.apache.org/enforcer/enforcer-rules/dependencyConvergence.html) rule in the maven-enforcer-plugin
+* [duplicate-finder-maven-plugin](https://github.com/basepom/duplicate-finder-maven-plugin)
 * [sbt-updates](https://github.com/rtimush/sbt-updates)
 * [Dependency Management plugin for Gradle](https://docs.spring.io/dependency-management-plugin/docs/current/reference/html/)
 
