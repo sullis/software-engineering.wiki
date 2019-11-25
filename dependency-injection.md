@@ -1,6 +1,7 @@
 # Articles
 
 - [Martin Fowler: dependency injection](https://martinfowler.com/articles/injection.html)
+- [Inversion of Control history](http://picocontainer.com/inversion-of-control-history.html)
 
 # Video
 
