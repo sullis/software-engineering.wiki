@@ -1,3 +1,6 @@
+# Articles
+
+- [Martin Fowler: dependency injection](https://martinfowler.com/articles/injection.html)
 
 # Video
 
