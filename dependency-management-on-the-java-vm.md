@@ -2,6 +2,7 @@
 # Build tools
 * [jdeps](https://docs.oracle.com/en/java/javase/11/tools/jdeps.html)
 * [dependencyConvergence](https://maven.apache.org/enforcer/enforcer-rules/dependencyConvergence.html) rule in the maven-enforcer-plugin
+* [bannedDependencies](https://maven.apache.org/enforcer/enforcer-rules/bannedDependencies.html) rule in the maven-enforcer-plugin
 * [duplicate-finder-maven-plugin](https://github.com/basepom/duplicate-finder-maven-plugin)
 * [missinglink-plugin](https://github.com/spotify/missinglink)
 * [mima-maven-plugin](https://github.com/kelnos/mima-maven-plugin)
