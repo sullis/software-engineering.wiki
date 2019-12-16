@@ -1,6 +1,7 @@
 - [Five lessons from principal engineers on building reliable services (DOP328)](https://www.youtube.com/watch?v=VVQIiEOJVEY)
 - [Amazon's approach to high-availability deployment (DOP404-R1)](https://www.youtube.com/watch?v=bCgD2bX1LI4)
 - [Moving to event-driven architectures (SVS308-R1)](https://www.youtube.com/watch?v=h46IquqjF3E) - Tim Bray
+- [Innovation at Speed](https://www.youtube.com/watch?v=8ona5ZTu4_E) - Adrian Cockcroft
 - [Deep dive on Arm-based EC2 instances powered by AWS Graviton (CMP322-R1)](https://www.youtube.com/watch?v=4jImmuMqnwc)
 - [Running Kubernetes Applications on AWS Fargate (CON326-R1)](https://www.youtube.com/watch?v=m-3tMXmWWQw)
 - [AWS Fargate under the hood (CON423-R1)](https://www.youtube.com/watch?v=Hr-zOaBGyEA)
