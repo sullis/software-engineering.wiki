@@ -1,2 +1,18 @@
-
-TODO
+- [Five lessons from principal engineers on building reliable services (DOP328)](https://www.youtube.com/watch?v=VVQIiEOJVEY)
+- [Moving to event-driven architectures (SVS308-R1)](https://www.youtube.com/watch?v=h46IquqjF3E) - Tim Bray
+- [Deep dive on Arm-based EC2 instances powered by AWS Graviton (CMP322-R1)](https://www.youtube.com/watch?v=4jImmuMqnwc)
+- [Running Kubernetes Applications on AWS Fargate (CON326-R1)](https://www.youtube.com/watch?v=m-3tMXmWWQw)
+- [AWS Fargate under the hood (CON423-R1)](https://www.youtube.com/watch?v=Hr-zOaBGyEA)
+- [Best practices for CI/CD using AWS Fargate and Amazon ECS (CON333-R)](https://www.youtube.com/watch?v=7FVK0i9edyg) - Clare Liguori
+- [Building event-driven architectures with Amazon EventBridge (API320)](https://www.youtube.com/watch?v=Hih-bF8qYgU)
+- [Amazon DynamoDB deep dive: Advanced design patterns (DAT403-R1)](https://www.youtube.com/watch?v=6yqfmXiZTlM)
+- [How to build a company founded on engineering principles (STP208)](https://www.youtube.com/watch?v=Dg_ZuyqUV1M)
+- [PartiQL: One query language for all of your data (OPN207)](https://www.youtube.com/watch?v=ZsEOhCOFOe4)
+- [Best practices for AWS Lambda and Java (SVS403-R1)](https://www.youtube.com/watch?v=ddg1u5HLwg8)
+- [Migrating AWS Lambda's front end from Java 8 to Java 11 (OPN304)](https://www.youtube.com/watch?v=Cg3mM8UYh-Q)
+- [Deep dive into AWS Cloud Development Kit (DOP402-R1)](https://www.youtube.com/watch?v=9As_ZIjUGmY)
+- [Continuous delivery to AWS with GitHub Actions (DOP322-S)](https://www.youtube.com/watch?v=KJNj37ZXPqE)
+- [Building microservices with AWS Lambda (SVS343-R1)](https://www.youtube.com/watch?v=TOn0xhev0Uk) - Chris Munns
+- [Serverless architectural patterns and best practices (ARC307-R3)](https://www.youtube.com/watch?v=9IYpGTS7Jy0)
+- [Operational excellence with Amazon Aurora PostgreSQL (GPSTEC345)](https://www.youtube.com/watch?v=UsNmIo4ymUo)
+- [Amazon Aurora storage demystified: How it all works (DAT309-R)](https://www.youtube.com/watch?v=uaQEGLKtw54)
