@@ -14,6 +14,7 @@
 - [Migrating AWS Lambda's front end from Java 8 to Java 11 (OPN304)](https://www.youtube.com/watch?v=Cg3mM8UYh-Q)
 - [Deep dive into AWS Cloud Development Kit (DOP402-R1)](https://www.youtube.com/watch?v=9As_ZIjUGmY)
 - [Continuous delivery to AWS with GitHub Actions (DOP322-S)](https://www.youtube.com/watch?v=KJNj37ZXPqE)
+- [Architecting and operating resilient serverless systems at scale (SVS407-R2)](https://www.youtube.com/watch?v=Fup5vHEvU50)
 - [Building microservices with AWS Lambda (SVS343-R1)](https://www.youtube.com/watch?v=TOn0xhev0Uk) - Chris Munns
 - [Serverless architectural patterns and best practices (ARC307-R3)](https://www.youtube.com/watch?v=9IYpGTS7Jy0)
 - [Operational excellence with Amazon Aurora PostgreSQL (GPSTEC345)](https://www.youtube.com/watch?v=UsNmIo4ymUo)
