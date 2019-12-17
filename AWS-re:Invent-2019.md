@@ -17,5 +17,7 @@
 - [Architecting and operating resilient serverless systems at scale (SVS407-R2)](https://www.youtube.com/watch?v=Fup5vHEvU50)
 - [Building microservices with AWS Lambda (SVS343-R1)](https://www.youtube.com/watch?v=TOn0xhev0Uk) - Chris Munns
 - [Serverless architectural patterns and best practices (ARC307-R3)](https://www.youtube.com/watch?v=9IYpGTS7Jy0)
+- [What's new in Amazon Aurora (DAT202-R1)](https://www.youtube.com/watch?v=QJB1vUlkmWQ)
 - [Operational excellence with Amazon Aurora PostgreSQL (GPSTEC345)](https://www.youtube.com/watch?v=UsNmIo4ymUo)
+- [Deep dive on Amazon Aurora with PostgreSQL compatibility (DAT328-R1)](https://www.youtube.com/watch?v=Ul-j5fKfv2k)
 - [Amazon Aurora storage demystified: How it all works (DAT309-R)](https://www.youtube.com/watch?v=uaQEGLKtw54)
