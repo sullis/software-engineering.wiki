@@ -1,7 +1,14 @@
 
+# Presentations
+
 - [Advanced GitHub Actions: workflows for production grade CI/CD - GitHub Universe 2019](https://www.youtube.com/watch?v=0ahRkhrOePo)
 - [Machine learning operations with GitHub Actions and Kubernetes - GitHub Universe 2019](https://www.youtube.com/watch?v=Ll50l3fsoYs)
 - [Secure container development workflows with Anchore and GitHub Actions- GitHub Universe 2019](https://www.youtube.com/watch?v=bZwlD6rh3FA)
 - [Actions Packaged: Using GitHub Actions and GitHub Package Registry - GitHub Universe 2019](https://www.youtube.com/watch?v=5bvafq4zSUo)
 - [Continuous delivery to AWS with GitHub Actions (DOP322-S)](https://www.youtube.com/watch?v=KJNj37ZXPqE) - AWS re:Invent 2019
 
+# Actions
+- [official AWS Actions](https://github.com/aws-actions)
+- [official Terraform Actions](https://www.terraform.io/docs/github-actions/index.html)
+- [Twilio SMS Action](https://github.com/twilio-labs/actions-sms)
+- [GitHub Actions for Azure](https://github.com/Azure/actions)
