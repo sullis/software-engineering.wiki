@@ -12,3 +12,5 @@
 - [official Terraform Actions](https://www.terraform.io/docs/github-actions/index.html)
 - [Twilio SMS Action](https://github.com/twilio-labs/actions-sms)
 - [GitHub Actions for Azure](https://github.com/Azure/actions)
+- [Pulumi GitHub Actions](https://github.com/pulumi/actions)
+
