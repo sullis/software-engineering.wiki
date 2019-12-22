@@ -14,3 +14,6 @@
 - [GitHub Actions for Azure](https://github.com/Azure/actions)
 - [Pulumi GitHub Actions](https://www.pulumi.com/docs/guides/continuous-delivery/github-actions/)
 
+# Articles
+- [GitHub Actions advent calendar](https://www.edwardthomson.com/blog/github_actions_advent_calendar.html)
+
