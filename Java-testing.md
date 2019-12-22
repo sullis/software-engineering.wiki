@@ -5,3 +5,5 @@
 - [Cleaner tests with Mockito 2](https://www.youtube.com/watch?v=Rl7g0duuDkU) - Szczepan Faber
 - [Integration Testing with Docker and Testcontainers](https://www.youtube.com/watch?v=L_i61qTg510) - Kevin Wittek
 - [Stopping entropy with ArchUnit](https://www.youtube.com/watch?v=AOKqpnCDtWU) - Alexander Schwartz
+- [Beyond Selenium](https://www.youtube.com/watch?v=1m2AcmiEdpI)
+
