@@ -10,9 +10,9 @@
 # Actions
 - [official AWS Actions](https://github.com/aws-actions)
 - [official Terraform Actions](https://www.terraform.io/docs/github-actions/index.html)
+- [official Azure Actions](https://github.com/Azure/actions)
+- [official Pulumi Actions](https://www.pulumi.com/docs/guides/continuous-delivery/github-actions/)
 - [Twilio SMS Action](https://github.com/twilio-labs/actions-sms)
-- [GitHub Actions for Azure](https://github.com/Azure/actions)
-- [Pulumi GitHub Actions](https://www.pulumi.com/docs/guides/continuous-delivery/github-actions/)
 
 # Articles
 - [GitHub Actions advent calendar](https://www.edwardthomson.com/blog/github_actions_advent_calendar.html)
