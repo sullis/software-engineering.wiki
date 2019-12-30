@@ -17,8 +17,8 @@
 - [Using Swagger to detect breaking API changes](https://swagger.io/blog/api-development/using-swagger-to-detect-breaking-api-changes/)
 
 # Diff tools
-- [Azure openapi diff](https://github.com/Azure/openapi-diff)
-- [Atlassian openapi-diff](https://bitbucket.org/atlassian/openapi-diff/src/master/README.md)
-- [openapi-diff](https://github.com/quen2404/openapi-diff) Java library
-- [Swagger::Diff](https://github.com/civisanalytics/swagger-diff) - Ruby
+- [Azure openapi diff](https://github.com/Azure/openapi-diff) (TypeScript)
+- [Atlassian openapi-diff](https://bitbucket.org/atlassian/openapi-diff/src/master/README.md) (TypeScript)
+- [openapi-diff](https://github.com/quen2404/openapi-diff) (Java library)
+- [Swagger::Diff](https://github.com/civisanalytics/swagger-diff) (Ruby)
 
