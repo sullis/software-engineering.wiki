@@ -20,3 +20,5 @@
 - [Azure openapi diff](https://github.com/Azure/openapi-diff)
 - [Atlassian openapi-diff](https://bitbucket.org/atlassian/openapi-diff/src/master/README.md)
 - [openapi-diff](https://github.com/quen2404/openapi-diff) Java library
+- [Swagger::Diff](https://github.com/civisanalytics/swagger-diff) - Ruby
+
