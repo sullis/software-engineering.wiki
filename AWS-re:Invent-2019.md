@@ -2,7 +2,7 @@
 - [Amazon's approach to high-availability deployment (DOP404-R1)](https://www.youtube.com/watch?v=bCgD2bX1LI4)
 - [Moving to event-driven architectures (SVS308-R1)](https://www.youtube.com/watch?v=h46IquqjF3E) - Tim Bray
 - [Innovation at Speed](https://www.youtube.com/watch?v=8ona5ZTu4_E) - Adrian Cockcroft
-- [Deep dive on Arm-based EC2 instances powered by AWS Graviton (CMP322-R1)](https://www.youtube.com/watch?v=4jImmuMqnwc)
+- [Architecting and operating resilient serverless systems at scale (SVS407-R2)](https://www.youtube.com/watch?v=Fup5vHEvU50)
 - [Running Kubernetes Applications on AWS Fargate (CON326-R1)](https://www.youtube.com/watch?v=m-3tMXmWWQw)
 - [AWS Fargate under the hood (CON423-R1)](https://www.youtube.com/watch?v=Hr-zOaBGyEA)
 - [Best practices for CI/CD using AWS Fargate and Amazon ECS (CON333-R)](https://www.youtube.com/watch?v=7FVK0i9edyg) - Clare Liguori
@@ -14,10 +14,10 @@
 - [Migrating AWS Lambda's front end from Java 8 to Java 11 (OPN304)](https://www.youtube.com/watch?v=Cg3mM8UYh-Q)
 - [Deep dive into AWS Cloud Development Kit (DOP402-R1)](https://www.youtube.com/watch?v=9As_ZIjUGmY)
 - [Continuous delivery to AWS with GitHub Actions (DOP322-S)](https://www.youtube.com/watch?v=KJNj37ZXPqE)
-- [Architecting and operating resilient serverless systems at scale (SVS407-R2)](https://www.youtube.com/watch?v=Fup5vHEvU50)
 - [Building microservices with AWS Lambda (SVS343-R1)](https://www.youtube.com/watch?v=TOn0xhev0Uk) - Chris Munns
 - [Serverless architectural patterns and best practices (ARC307-R3)](https://www.youtube.com/watch?v=9IYpGTS7Jy0)
 - [What's new in Amazon Aurora (DAT202-R1)](https://www.youtube.com/watch?v=QJB1vUlkmWQ)
 - [Operational excellence with Amazon Aurora PostgreSQL (GPSTEC345)](https://www.youtube.com/watch?v=UsNmIo4ymUo)
 - [Deep dive on Amazon Aurora with PostgreSQL compatibility (DAT328-R1)](https://www.youtube.com/watch?v=Ul-j5fKfv2k)
 - [Amazon Aurora storage demystified: How it all works (DAT309-R)](https://www.youtube.com/watch?v=uaQEGLKtw54)
+- [Deep dive on Arm-based EC2 instances powered by AWS Graviton (CMP322-R1)](https://www.youtube.com/watch?v=4jImmuMqnwc)
