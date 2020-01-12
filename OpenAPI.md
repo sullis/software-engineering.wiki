@@ -11,6 +11,11 @@
 - [MicroProfile OpenAPI - code first or design first?](https://www.youtube.com/watch?v=vnCuFk1Ayqs) - EclipseCon Europe 2019
 - [OpenAPI, an eBay perspective](https://www.youtube.com/watch?v=72YOA9rCJfw) - APIdays San Francisco 2019
 - [OpenAPIs are everywhere](https://www.youtube.com/watch?v=-lDot4Yn7Dg) - EclipseCon Europe 2018
+- [Implementing OpenAPI and GraphQL services with gRPC](https://static.sched.com/hosted_files/asc2019/01/Implementing%20OpenAPI%20and%20GraphQL%20services%20with%20gRPC.pdf) - Tim Burks, Google, 2019
+
+
+# Articles
+- [OpenAPI and gRPC side by side](https://medium.com/apis-and-digital-transformation/openapi-and-grpc-side-by-side-b6afb08f75ed)
 
 # Breaking changes
 - [How to avoid breaking changes](https://www.davidkaya.com/with-openapi-against-breaking-changes/)
