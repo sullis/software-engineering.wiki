@@ -9,3 +9,7 @@
 - [CI/CD in Light Speed with K8s and Argo CD](https://www.youtube.com/watch?v=OdzH82VpMwI) - Intuit, KubeCon North America 2018
 - [Controlling Pipeline Sprawl](https://www.youtube.com/watch?v=rZjwIroFmTA) - Angel Rivera, DeliveryConf 2020
 - [Continuous Delivery for Legacy Code](https://www.youtube.com/watch?v=AaexmSPQVpU) - Richard Gross, BuildStuff 2019
+
+# Articles
+- [AWS: Going faster with Continuous Delivery](https://aws.amazon.com/builders-library/going-faster-with-continuous-delivery/)
+- [AWS: Move fast in the right direction](https://etherealbits.com/2019/01/move-fast-in-the-right-direction/)
