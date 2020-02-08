@@ -17,3 +17,9 @@
 # Articles
 - [GitHub Actions advent calendar](https://www.edwardthomson.com/blog/github_actions_advent_calendar.html)
 
+# Projects that use GitHubActions
+- [Ruby on Rails](https://github.com/rails/rails/tree/master/.github/workflows)
+- [dropwizard](https://github.com/dropwizard/dropwizard/tree/master/.github/workflows)
+- [testcontainers-java](https://github.com/testcontainers/testcontainers-java/tree/master/.github/workflows)
+
+
