@@ -1,6 +1,6 @@
 
 # Presentations
-
+- [Continuous Delivery with GitHub Actions](https://speakerdeck.com/sullis/continuous-delivery-with-github-actions-deliveryconf-2020) - DeliveryConf 2020
 - [Advanced GitHub Actions: workflows for production grade CI/CD - GitHub Universe 2019](https://www.youtube.com/watch?v=0ahRkhrOePo)
 - [Machine learning operations with GitHub Actions and Kubernetes - GitHub Universe 2019](https://www.youtube.com/watch?v=Ll50l3fsoYs)
 - [Secure container development workflows with Anchore and GitHub Actions- GitHub Universe 2019](https://www.youtube.com/watch?v=bZwlD6rh3FA)
