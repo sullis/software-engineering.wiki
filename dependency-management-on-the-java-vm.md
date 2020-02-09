@@ -23,6 +23,7 @@
 * [GitLab dependency scanning](https://docs.gitlab.com/ee/user/application_security/dependency_scanning/)
 
 # Articles
+* [Dependency verification in Gradle 6.2](https://docs.gradle.org/6.2-rc-1/userguide/dependency_verification.html)
 * [Avoiding dependency hell with Gradle 6](https://blog.gradle.org/avoiding-dependency-hell-gradle-6)
 * [Optional dependencies are not optional](https://blog.gradle.org/optional-dependencies)
 * [Dependency convergence in Maven](http://web.archive.org/web/20130121032442/http://www.jasonwhaley.com/blog/2012/03/21/dependency-convergence-in-maven/)
