@@ -1,8 +1,11 @@
 # Videos
-* [Testing in Production at Flow Commerce](https://www.youtube.com/watch?v=9C0efJkT0Hg) (Mike Bryzek - QCon San Francisco 2017)
-* [Testing in Production at LinkedIn](https://www.youtube.com/watch?v=lbO6INBICpQ) (Szczepan Faber - Devoxx Poland 2018)
 * [Yes, I test in production. And so should you](https://www.youtube.com/watch?v=t3wO3FkbqzM) (Charity Majors - EuRuKo 2019)
+* [Testing in Production at LinkedIn](https://www.youtube.com/watch?v=lbO6INBICpQ) (Szczepan Faber - Devoxx Poland 2018)
+* [Testing in Production at Flow Commerce](https://www.youtube.com/watch?v=9C0efJkT0Hg) (Mike Bryzek - QCon San Francisco 2017)
+* [Do It In Production](http://www.setheliot.com/blog/do-it-in-production-testbash-2013/) (Seth Eliot - TestBash 2013)
 
 # Articles
 * [I test in production](https://increment.com/testing/i-test-in-production/) - Charity Majors, August 2019
+* [Testing in Production](http://www.setheliot.com/blog/wp-content/uploads/2014/09/1_October2011.pdf) - Seth Eliot, October 2011
+
 
