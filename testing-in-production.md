@@ -6,6 +6,7 @@
 * [Testing in Production](http://www.setheliot.com/blog/software-test-professionals-conference-2011/) (Seth Eliot - March 2011)
 
 # Articles
+* [Testing-in-production at Uber](https://eng.uber.com/multitenancy-microservice-architecture/) - March 2020
 * [I test in production](https://increment.com/testing/i-test-in-production/) - Charity Majors, August 2019
 * [Testing in Production](http://www.setheliot.com/blog/wp-content/uploads/2014/09/1_October2011.pdf) - Seth Eliot, October 2011
 
