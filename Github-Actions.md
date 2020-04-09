@@ -13,6 +13,7 @@
 - [official Azure Actions](https://github.com/Azure/actions)
 - [official Pulumi Actions](https://www.pulumi.com/docs/guides/continuous-delivery/github-actions/)
 - [Twilio SMS Action](https://github.com/twilio-labs/actions-sms)
+- [AWS Chalice Action](https://github.com/5tigerjelly/chalice-action)
 
 # Articles
 - [GitHub Actions advent calendar](https://www.edwardthomson.com/blog/github_actions_advent_calendar.html)
