@@ -9,3 +9,8 @@
 - [JSON test assertions](https://www.youtube.com/watch?v=XOUo3JT-l8I) - Paweł Mikołajczyk
 - [Beyond Selenium](https://www.youtube.com/watch?v=1m2AcmiEdpI)
 
+# Java libraries
+- [jazon](https://github.com/zendesk/jazon)
+- [JsonUnit](https://github.com/lukas-krecan/JsonUnit)
+- [JSONAssert](https://github.com/skyscreamer/JSONassert)
+- [pitest](https://pitest.org/)
