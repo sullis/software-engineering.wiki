@@ -11,7 +11,7 @@
 
 ## Kent Beck "Make the change easy, then make the easy change"
 
-[[images/refactoring/refactoring-tweet-kent-beck-september-2012.png]]
+[[images/refactoring/refactoring-tweet-kent-beck-september-2012.png](https://twitter.com/KentBeck/status/250733358307500032)]
 
 [[images/refactoring/refactoring-tweet-kent-beck-ddd-europe-february-2020.png]]
 
