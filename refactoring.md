@@ -9,7 +9,7 @@
 
 [[images/refactoring/refactoring-pragmatic-programmer1.png]]
 
-## Kent Beck "Make the change easy, then make the easy change"
+## Kent Beck: "Make the change easy, then make the easy change"
 
 [[images/refactoring/refactoring-tweet-kent-beck-september-2012.png]]
 
