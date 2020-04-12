@@ -13,3 +13,4 @@
 # Articles
 - [AWS: Going faster with Continuous Delivery](https://aws.amazon.com/builders-library/going-faster-with-continuous-delivery/)
 - [AWS: Move fast in the right direction](https://etherealbits.com/2019/01/move-fast-in-the-right-direction/)
+- [Managed Delivery: Evolving Continuous Delivery at Netflix](https://blog.spinnaker.io/managed-delivery-evolving-continuous-delivery-at-netflix-eb74877fb33c)
