@@ -22,6 +22,7 @@
 - [Ruby on Rails](https://github.com/rails/rails/tree/master/.github/workflows)
 - [dropwizard](https://github.com/dropwizard/dropwizard/tree/master/.github/workflows)
 - [testcontainers-java](https://github.com/testcontainers/testcontainers-java/tree/master/.github/workflows)
+- [assertj-core](https://github.com/joel-costigliola/assertj-core/tree/master/.github/workflows)
 - [munit](https://github.com/scalameta/munit/tree/master/.github/workflows)
 
 
