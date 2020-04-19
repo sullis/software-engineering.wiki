@@ -1,0 +1,1 @@
+- [Scala best practices I wish someone'd told me about](https://www.youtube.com/watch?v=DGa58FfiMqc) -- Scala Days Lausanne 2019
