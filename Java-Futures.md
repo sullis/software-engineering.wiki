@@ -9,4 +9,10 @@
 * [com.twitter.util.Future](https://twitter.github.io/util/guide/util-cookbook/futures.html)
 * [org.gfccollective.concurrent.ScalaFutures](https://github.com/gfc-collective/gfc-concurrent/blob/master/src/main/scala/org/gfccollective/concurrent/ScalaFutures.scala)
 * [org.gfccollective.concurrent.FutureBuilder](https://github.com/gfc-collective/gfc-concurrent/blob/master/src/main/scala/org/gfccollective/concurrent/FutureBuilder.scala)
+
+# Videos
+* [Futures: Twitter vs Scala](https://www.youtube.com/watch?v=jiYe-LdPrS0)
+* [Making Our Future Better](https://www.youtube.com/watch?v=5FTJUUoT6y4) -- Viktor Klang
+
+# Articles
 * [Effective Scala: Futures](https://twitter.github.io/effectivescala/#Twitter's%20standard%20libraries-Futures)
