@@ -17,4 +17,7 @@
 - [Karate-DSL](https://github.com/intuit/karate)
 - [cucumber-jvm](https://github.com/cucumber/cucumber-jvm)
 - [rest-assured](https://github.com/rest-assured/rest-assured)
+- [assertj-core](https://github.com/joel-costigliola/assertj-core)
+- [assertj-db](https://github.com/assertj/assertj-db)
+- [assertj-assertions-generator](https://github.com/assertj/assertj-assertions-generator)
 
