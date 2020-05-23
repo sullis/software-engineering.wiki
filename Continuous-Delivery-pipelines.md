@@ -3,6 +3,7 @@
 - compliance
 - safety
 - repeatability
+- consistency
 - audit trail
 
 # Presentations
