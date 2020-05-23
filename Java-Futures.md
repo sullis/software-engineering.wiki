@@ -16,3 +16,8 @@
 
 # Articles
 * [Effective Scala: Futures](https://twitter.github.io/effectivescala/#Twitter's%20standard%20libraries-Futures)
+
+# Libraries
+* [future-converter](https://github.com/lukas-krecan/future-converter)
+* [awaitility](https://github.com/awaitility/awaitility)
+
