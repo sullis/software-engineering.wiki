@@ -2,3 +2,6 @@
 * [openapi-diff](https://github.com/quen2404/openapi-diff)
 * [openapi-diff-java](https://github.com/sullis/openapi-diff-java)
 * [zjsonpatch](https://github.com/flipkart-incubator/zjsonpatch)
+* [dep-tree-diff](https://github.com/wildfly/dep-tree-diff)
+* [dep-tree-diff-action](https://github.com/wildfly/dep-tree-diff-action)
+
