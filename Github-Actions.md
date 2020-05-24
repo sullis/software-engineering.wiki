@@ -7,6 +7,9 @@
 - [Actions Packaged: Using GitHub Actions and GitHub Package Registry - GitHub Universe 2019](https://www.youtube.com/watch?v=5bvafq4zSUo)
 - [Continuous delivery to AWS with GitHub Actions (DOP322-S)](https://www.youtube.com/watch?v=KJNj37ZXPqE) - AWS re:Invent 2019
 - [Save precious time with GitHub Actions](https://www.youtube.com/watch?v=ZLQzMSItzcU) - GitHub Satellite 2020
+- [Ship it with GitHub Actions and GitHub Packages](https://www.youtube.com/watch?v=-2UgL63_yB4) - GitHub Satellite 2020
+- [Accelerating cloud native deployment with GitHub Actions and AWS](https://www.youtube.com/watch?v=rOaShvTmZFk) - GitHub Satellite 2020
+
 
 # Actions
 - [official AWS Actions](https://github.com/aws-actions)
