@@ -6,6 +6,7 @@
 - [Secure container development workflows with Anchore and GitHub Actions- GitHub Universe 2019](https://www.youtube.com/watch?v=bZwlD6rh3FA)
 - [Actions Packaged: Using GitHub Actions and GitHub Package Registry - GitHub Universe 2019](https://www.youtube.com/watch?v=5bvafq4zSUo)
 - [Continuous delivery to AWS with GitHub Actions (DOP322-S)](https://www.youtube.com/watch?v=KJNj37ZXPqE) - AWS re:Invent 2019
+- [Save precious time with GitHub Actions](https://www.youtube.com/watch?v=ZLQzMSItzcU) - GitHub Satellite 2020
 
 # Actions
 - [official AWS Actions](https://github.com/aws-actions)
