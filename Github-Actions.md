@@ -9,6 +9,8 @@
 - [Save precious time with GitHub Actions](https://www.youtube.com/watch?v=ZLQzMSItzcU) - GitHub Satellite 2020
 - [Ship it with GitHub Actions and GitHub Packages](https://www.youtube.com/watch?v=-2UgL63_yB4) - GitHub Satellite 2020
 - [Accelerating cloud native deployment with GitHub Actions and AWS](https://www.youtube.com/watch?v=rOaShvTmZFk) - GitHub Satellite 2020
+- [Continuous Integration with GitHub Actions](https://www.youtube.com/watch?v=cyh8DU2QPzg) - GitHub Satellite 2020
+- [Continuous Delivery with GitHub Actions](https://www.youtube.com/watch?v=PYsZeFTdJ50) - GitHub Satellite 2020
 
 
 # Actions
