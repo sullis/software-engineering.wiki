@@ -13,6 +13,7 @@
 # Videos
 * [Futures: Twitter vs Scala](https://www.youtube.com/watch?v=jiYe-LdPrS0)
 * [Making Our Future Better](https://www.youtube.com/watch?v=5FTJUUoT6y4) -- Viktor Klang
+* [Upgrade Your Future](https://www.youtube.com/watch?v=USgfku1h7Hw) -- Scala Russia 28.09.2019
 
 # Articles
 * [Effective Scala: Futures](https://twitter.github.io/effectivescala/#Twitter's%20standard%20libraries-Futures)
