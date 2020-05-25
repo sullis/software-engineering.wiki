@@ -17,6 +17,13 @@
 1. [Readable](https://www.youtube.com/watch?v=bDaFPACTjj8)
 1. [Writable](https://www.youtube.com/watch?v=CAttTEUE9HM)
 1. [Fast](https://www.youtube.com/watch?v=L0dZ7MmW6xc)
+1. [Deterministic](https://www.youtube.com/watch?v=PwWyp-wpFiw)
+1. [Automated](https://www.youtube.com/watch?v=YQlmP08dj6g)
+1. [Isolated](https://www.youtube.com/watch?v=HApI2cspQus)
+1. [Composable](https://www.youtube.com/watch?v=Wf3WXYaMt8E)
+1. [Specific](https://www.youtube.com/watch?v=8lTfrCtPPNE)
+1. [Predictive](https://www.youtube.com/watch?v=7o5qxxx7SmI)
+1. [Inspiring](https://www.youtube.com/watch?v=2Q1O8XBVbZQ)
 
 # Java libraries
 - [jazon](https://github.com/zendesk/jazon)
