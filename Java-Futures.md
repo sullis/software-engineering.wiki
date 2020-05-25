@@ -12,7 +12,7 @@
 
 # Videos
 * [Futures: Twitter vs Scala](https://www.youtube.com/watch?v=jiYe-LdPrS0)
-* [Making Our Future Better](https://www.youtube.com/watch?v=5FTJUUoT6y4) -- Viktor Klang
+* [Making Our Future Better](https://www.youtube.com/watch?v=5FTJUUoT6y4) -- Viktor Klang, Scala Days Lausanne 2019
 * [Upgrade Your Future](https://www.youtube.com/watch?v=USgfku1h7Hw) -- Scala Russia 28.09.2019
 
 # Articles
