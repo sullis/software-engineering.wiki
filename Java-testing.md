@@ -6,6 +6,7 @@
 - [Integration Testing with Docker and Testcontainers](https://www.youtube.com/watch?v=L_i61qTg510) - Kevin Wittek at Devoxx UK 2019
 - [Testcontainers: a year-in-review](https://www.youtube.com/watch?v=YS0Xq6r9ChM) - Sergei Egorov at GeeCON 2019
 - [Stopping entropy with ArchUnit](https://www.youtube.com/watch?v=AOKqpnCDtWU) - Alexander Schwartz
+- [ScalaTest: you're asserting it wrong](https://www.youtube.com/watch?v=rRdswvatT7o) --  - Jacek Kunicki, Scalar 2019
 - [JSON test assertions](https://www.youtube.com/watch?v=XOUo3JT-l8I) - Paweł Mikołajczyk
 - [Beyond Selenium](https://www.youtube.com/watch?v=1m2AcmiEdpI)
 
