@@ -11,6 +11,13 @@
 - [JSON test assertions](https://www.youtube.com/watch?v=XOUo3JT-l8I) - Paweł Mikołajczyk
 - [Beyond Selenium](https://www.youtube.com/watch?v=1m2AcmiEdpI)
 
+# Kent Beck Test Desiderata
+1. [Behavior](https://www.youtube.com/watch?v=5LOdKDqdWYU)
+1. [Structure](https://www.youtube.com/watch?v=bvRRbWbQwDU)
+1. [Readable](https://www.youtube.com/watch?v=bDaFPACTjj8)
+1. [Writable](https://www.youtube.com/watch?v=CAttTEUE9HM)
+1. [Fast](https://www.youtube.com/watch?v=L0dZ7MmW6xc)
+
 # Java libraries
 - [jazon](https://github.com/zendesk/jazon)
 - [JsonUnit](https://github.com/lukas-krecan/JsonUnit)
