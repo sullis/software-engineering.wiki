@@ -21,5 +21,7 @@
 - [assertj-db](https://github.com/assertj/assertj-db)
 - [assertj-assertions-generator](https://github.com/assertj/assertj-assertions-generator)
 - [junit-toolbox](https://github.com/MichaelTamm/junit-toolbox)
+- [database-rider](https://github.com/database-rider/database-rider)
+
 
 
