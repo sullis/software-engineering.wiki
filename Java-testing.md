@@ -27,6 +27,8 @@
 1. [Inspiring](https://www.youtube.com/watch?v=2Q1O8XBVbZQ)
 
 # Java libraries
+- [junit5](https://github.com/junit-team/junit5)
+- [junit4](https://github.com/junit-team/junit4)
 - [jazon](https://github.com/zendesk/jazon)
 - [JsonUnit](https://github.com/lukas-krecan/JsonUnit)
 - [JSONAssert](https://github.com/skyscreamer/JSONassert)
