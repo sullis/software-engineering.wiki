@@ -39,8 +39,10 @@
 - [assertj-assertions-generator](https://github.com/assertj/assertj-assertions-generator)
 - [hamcrest](https://github.com/hamcrest/JavaHamcrest)
 - [Google Truth](https://github.com/google/truth)
+- [junit-dataprovider](https://github.com/TNG/junit-dataprovider)
 - [junit-toolbox](https://github.com/MichaelTamm/junit-toolbox)
 - [database-rider](https://github.com/database-rider/database-rider)
+- [ArchUnit](https://github.com/TNG/ArchUnit)
 
 # Articles
 - [custom fluent assertions with AssertJ](https://blog.tratif.com/2018/01/16/custom-fluent-assertions-with-assertj/)
