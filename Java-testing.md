@@ -37,6 +37,8 @@
 - [assertj-core](https://github.com/joel-costigliola/assertj-core)
 - [assertj-db](https://github.com/assertj/assertj-db)
 - [assertj-assertions-generator](https://github.com/assertj/assertj-assertions-generator)
+- [hamcrest](https://github.com/hamcrest/JavaHamcrest)
+- [Google Truth](https://github.com/google/truth)
 - [junit-toolbox](https://github.com/MichaelTamm/junit-toolbox)
 - [database-rider](https://github.com/database-rider/database-rider)
 
