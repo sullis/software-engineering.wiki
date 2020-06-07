@@ -41,6 +41,7 @@
 - [assertj-assertions-generator](https://github.com/assertj/assertj-assertions-generator)
 - [hamcrest](https://github.com/hamcrest/JavaHamcrest)
 - [Google Truth](https://github.com/google/truth)
+- [strikt](https://github.com/robfletcher/strikt) - Kotlin
 - [junit-dataprovider](https://github.com/TNG/junit-dataprovider)
 - [junit-toolbox](https://github.com/MichaelTamm/junit-toolbox)
 - [database-rider](https://github.com/database-rider/database-rider)
