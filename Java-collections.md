@@ -6,5 +6,8 @@
 - [Vavr Collections](https://www.vavr.io/vavr-docs/)
 - [HPPC](https://github.com/carrotsearch/hppc)
 - [FastTuple](https://github.com/boundary/fasttuple)
+- [pcollections](https://github.com/hrldcpr/pcollections)
+- [FastUtil](https://github.com/vigna/fastutil)
+
 
 
