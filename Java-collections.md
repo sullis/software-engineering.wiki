@@ -9,5 +9,7 @@
 - [pcollections](https://github.com/hrldcpr/pcollections)
 - [FastUtil](https://github.com/vigna/fastutil)
 
+Presentations
+- [Implementing the Scala 2.13 collections](https://www.youtube.com/watch?v=L1lxZ1LBuGI)
 
 
