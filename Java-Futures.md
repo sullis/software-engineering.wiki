@@ -3,6 +3,7 @@
 * [java.util.concurrent.CompletableFuture](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html)
 * [Guava ListenableFuture](https://github.com/google/guava/wiki/ListenableFutureExplained)
 * [Netty Future](https://netty.io/4.0/api/io/netty/util/concurrent/Future.html)
+* [Vavr Future](https://github.com/vavr-io/vavr/blob/master/src/main/java/io/vavr/concurrent/Future.java)
 
 # Scala
 * [scala.concurrent.Future](https://www.scala-lang.org/api/current/scala/concurrent/Future.html)
