@@ -8,11 +8,11 @@ video: https://www.youtube.com/watch?v=rnygCAvVBj8
 
 [[images/adrian-cockcroft-craftconf-2019/000-title.png]]
 
-✅ **"Smaller changes are better"**
+✅ "Smaller changes are better"
 
 [[images/adrian-cockcroft-craftconf-2019/010.png]]
 
-**"Lots of small changes"**
+✅ **"Lots of small changes"**
 
 [[images/adrian-cockcroft-craftconf-2019/020.png]]
 
