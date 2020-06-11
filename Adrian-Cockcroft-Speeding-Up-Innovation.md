@@ -43,6 +43,8 @@ video: https://www.youtube.com/watch?v=rnygCAvVBj8
 
 [[images/adrian-cockcroft-craftconf-2019/060.png]]
 
+**"Build and test cost in $ and people: drive to reduce"**
+
 **"Number of tickets filed per deploy: drive to one"**
 
 [[images/adrian-cockcroft-craftconf-2019/070.png]]
