@@ -4,6 +4,8 @@ Speeding Up Innovation
 Adrian Cockcroft - VP Cloud Architecture Strategy at AWS
 ```
 
+YouTube video: https://www.youtube.com/watch?v=rnygCAvVBj8
+
 [[images/adrian-cockcroft-craftconf-2019/000-title.png]]
 
 "Smaller changes are better"
