@@ -5,7 +5,7 @@
 * [[dependency injection|dependency-injection]]
 * [[GitHub Actions|Github-Actions]]
 * [[Java testing|Java-testing]]
-* [[Adrian Cockcroft: Speeding Up Innovation (2019)|Adrian-Cockcroft-Speeding-Up-Innovation]]
+* [[Adrian Cockcroft: Speeding Up Innovation (CraftConf 2019)|Adrian-Cockcroft-Speeding-Up-Innovation]]
 
 
 
