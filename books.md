@@ -6,7 +6,7 @@
 # 2019
 - [Team Topologies](https://teamtopologies.com/book)
 - [An Elegant Puzzle](https://lethain.com/elegant-puzzle/) - Will Larson
-- [War, Peace, and IT}(https://www.amazon.com/War-Peace-Business-Leadership-Technology-ebook/dp/B07JZHCVY9/) - Mark Schwartz
+- [War, Peace, and IT](https://www.amazon.com/War-Peace-Business-Leadership-Technology-ebook/dp/B07JZHCVY9/) - Mark Schwartz
 
 # 2018
 - [Accelerate](https://itrevolution.com/book/accelerate/) - Nicole Forsgren
