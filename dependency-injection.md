@@ -1,5 +1,6 @@
 # Articles
 
+- [what is dependency injection?](https://blog.softwaremill.com/what-is-dependency-injection-8c9e7805502f)
 - [Martin Fowler: dependency injection](https://martinfowler.com/articles/injection.html)
 - [Inversion of Control history](http://picocontainer.com/inversion-of-control-history.html)
 
