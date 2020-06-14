@@ -1,9 +1,11 @@
-
 # Articles
 - [When debugging, your attitude matters](https://jvns.ca/blog/debugging-attitude-matters/) - Julia Evans
 - [What does debugging a program look like?](https://jvns.ca/blog/2019/06/23/a-few-debugging-resources/) - Julia Evans
 - [How to debug](https://blog.regehr.org/archives/199) - John Regehr
 - [debugging poster](http://debuggingrules.com/?page_id=40) - Dave Agans
+
+# Books
+- [Why Programs Fail: A Guide to Systematic Debugging](https://www.amazon.com/Why-Programs-Fail-Systematic-Debugging/dp/0123745152/) - Andreas Zeller
 
 # Presentations
 - [Resolving Outages Faster with Better Debugging Strategies](https://www.youtube.com/watch?v=WGoR2S410dY) - Liz Fong-Jones and Adam Mckaig, Google at SREcon18 Americas
