@@ -7,3 +7,4 @@ Articles
 
 Presentations
 - [Resolving Outages Faster with Better Debugging Strategies](https://www.youtube.com/watch?v=WGoR2S410dY) - Liz Fong-Jones and Adam Mckaig, Google at SREcon18 Americas
+- [Automated Debugging of Bad Deployments](https://www.youtube.com/watch?v=jK7P7pWbdMI) - Joe Gordon, Pinterest at SREcon17 Americas
