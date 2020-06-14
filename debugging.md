@@ -6,6 +6,7 @@
 
 # Books
 - [Why Programs Fail: A Guide to Systematic Debugging](https://www.amazon.com/Why-Programs-Fail-Systematic-Debugging/dp/0123745152/) - Andreas Zeller
+- [Effective Debugging](https://www.amazon.com/Effective-Debugging-Specific-Software-Development-ebook/dp/B01HMR617O/) - Diomidis Spinellis
 
 # Presentations
 - [Resolving Outages Faster with Better Debugging Strategies](https://www.youtube.com/watch?v=WGoR2S410dY) - Liz Fong-Jones and Adam Mckaig, Google at SREcon18 Americas
