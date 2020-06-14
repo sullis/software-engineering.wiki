@@ -14,3 +14,5 @@
 - [Automated Debugging of Bad Deployments](https://www.youtube.com/watch?v=jK7P7pWbdMI) - Joe Gordon, Pinterest at SREcon17 Americas
 - [Debugging with the Scientific Method](https://www.youtube.com/watch?v=FihU5JxmnBg) - Stuart Halloway (2015)
 - [The Scientific Method of Troubleshooting](https://www.youtube.com/watch?v=8iVsG-0Lm-c) - Blithe Rocher (2015)
+- [Debugging Docker in Production](https://www.youtube.com/watch?v=AdMqCUhvRz8) - Bryan Cantrill, DockerCon 2015
+
