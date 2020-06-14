@@ -12,4 +12,4 @@
 - [Resolving Outages Faster with Better Debugging Strategies](https://www.youtube.com/watch?v=WGoR2S410dY) - Liz Fong-Jones and Adam Mckaig, Google at SREcon18 Americas
 - [Automated Debugging of Bad Deployments](https://www.youtube.com/watch?v=jK7P7pWbdMI) - Joe Gordon, Pinterest at SREcon17 Americas
 - [Debugging with the Scientific Method](https://www.youtube.com/watch?v=FihU5JxmnBg) - Stuart Halloway (2015)
-
+- [The Scientific Method of Troubleshooting](https://www.youtube.com/watch?v=8iVsG-0Lm-c) - Blithe Rocher (2015)
