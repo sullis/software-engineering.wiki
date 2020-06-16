@@ -4,7 +4,7 @@
 - [Fundamentals of Software Architecture](https://www.oreilly.com/library/view/fundamentals-of-software/9781492043447/) - Mark Richards and Neal Ford
 
 # 2019
-- [Team Topologies](https://teamtopologies.com/book)
+- [Team Topologies](https://teamtopologies.com/book) - Matthew Skelton and Manuel Pais
 - [An Elegant Puzzle](https://lethain.com/elegant-puzzle/) - Will Larson
 - [War, Peace, and IT](https://www.amazon.com/War-Peace-Business-Leadership-Technology-ebook/dp/B07JZHCVY9/) - Mark Schwartz
 
