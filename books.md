@@ -6,6 +6,7 @@
 # 2019
 - [Pragmatic Programmer, 20th Anniversary Edition](https://pragprog.com/titles/tpp20/) - David Thomas, Andrew Hunt
 - [Team Topologies](https://teamtopologies.com/book) - Matthew Skelton and Manuel Pais
+- [Monolith to Microservices](https://samnewman.io/books/monolith-to-microservices/) - Sam Newman
 - [An Elegant Puzzle](https://lethain.com/elegant-puzzle/) - Will Larson
 - [War, Peace, and IT](https://www.amazon.com/War-Peace-Business-Leadership-Technology-ebook/dp/B07JZHCVY9/) - Mark Schwartz
 
