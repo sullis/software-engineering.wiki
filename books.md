@@ -10,5 +10,6 @@
 
 # 2018
 - [Accelerate](https://itrevolution.com/book/accelerate/) - Nicole Forsgren
+- [Refactoring (2nd edition)](https://martinfowler.com/books/refactoring.html) - Martin Fowler
 - [A Philosophy of Software Design](https://www.amazon.com/Philosophy-Software-Design-John-Ousterhout/dp/1732102201) - John Ousterhout
 - [Effective Java](https://www.amazon.com/Effective-Java-Joshua-Bloch/dp/0134685997) - Joshua Bloch
