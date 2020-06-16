@@ -49,3 +49,7 @@
 
 # Articles
 - [custom fluent assertions with AssertJ](https://blog.tratif.com/2018/01/16/custom-fluent-assertions-with-assertj/)
+
+# Timeouts
+- [JUnit 5: Timeout](https://junit.org/junit5/docs/current/api/org.junit.jupiter.api/org/junit/jupiter/api/Timeout.html)
+
