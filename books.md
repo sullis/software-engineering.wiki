@@ -1,5 +1,5 @@
 # 2020
-- [Software Engineering at Google](https://www.oreilly.com/library/view/software-engineering-at/9781492082781/)
+- [Software Engineering at Google](https://www.oreilly.com/library/view/software-engineering-at/9781492082781/) - Titus Winters, Tom Manshreck, Hyrum Wright
 - [Software Architect Elevator](https://www.oreilly.com/library/view/the-software-architect/9781492077534/) - Gregor Hohpe
 - [Fundamentals of Software Architecture](https://www.oreilly.com/library/view/fundamentals-of-software/9781492043447/) - Mark Richards and Neal Ford
 
