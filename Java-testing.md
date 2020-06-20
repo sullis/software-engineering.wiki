@@ -11,6 +11,7 @@
 - [ScalaTest: you're asserting it wrong](https://www.youtube.com/watch?v=rRdswvatT7o) --  - Jacek Kunicki, Scalar 2019
 - [JSON test assertions](https://www.youtube.com/watch?v=XOUo3JT-l8I) - Paweł Mikołajczyk
 - [Beyond Selenium](https://www.youtube.com/watch?v=1m2AcmiEdpI)
+- [ZIO Test](https://www.youtube.com/watch?v=qDFfVinjDPQ)
 
 # Kent Beck Test Desiderata
 1. [Behavior](https://www.youtube.com/watch?v=5LOdKDqdWYU)
