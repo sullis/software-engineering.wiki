@@ -19,6 +19,7 @@
 - [official Azure Actions](https://github.com/Azure/actions)
 - [official Pulumi Actions](https://www.pulumi.com/docs/guides/continuous-delivery/github-actions/)
 - [Twilio SMS Action](https://github.com/twilio-labs/actions-sms)
+- [SonarCloud Action](https://github.com/SonarSource/sonarcloud-github-action)
 - [AWS Chalice Action](https://github.com/5tigerjelly/chalice-action)
 - [dep-tree-diff-action](https://github.com/wildfly/dep-tree-diff-action)
 
