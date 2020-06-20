@@ -28,6 +28,7 @@
 
 # Projects that use GitHub Actions
 - [Ruby on Rails](https://github.com/rails/rails/tree/master/.github/workflows)
+- [junit5](https://github.com/junit-team/junit5/tree/master/.github/workflows)
 - [dropwizard](https://github.com/dropwizard/dropwizard/tree/master/.github/workflows)
 - [micronaut-core](https://github.com/micronaut-projects/micronaut-core/tree/1.3.x/.github/workflows)
 - [spinnaker](https://github.com/spinnaker/kork/tree/master/.github/workflows)
