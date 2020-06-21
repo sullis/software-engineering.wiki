@@ -12,6 +12,7 @@
 - [JSON test assertions](https://www.youtube.com/watch?v=XOUo3JT-l8I) - Paweł Mikołajczyk
 - [Beyond Selenium](https://www.youtube.com/watch?v=1m2AcmiEdpI)
 - [ZIO Test](https://www.youtube.com/watch?v=qDFfVinjDPQ)
+- [Mutation Testing for Java](https://www.youtube.com/watch?v=LoFJajoJQ2g) - Henry Coles at GOTO Copenhagen 2019
 
 # Kent Beck Test Desiderata
 1. [Behavior](https://www.youtube.com/watch?v=5LOdKDqdWYU)
