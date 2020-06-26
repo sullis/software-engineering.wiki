@@ -25,6 +25,8 @@
 
 # Articles
 - [GitHub Actions advent calendar](https://www.edwardthomson.com/blog/github_actions_advent_calendar.html)
+- [Dependabot now updates your Actions workflows](https://github.blog/2020-06-25-dependabot-now-updates-your-actions-workflows/)
+
 
 # Projects that use GitHub Actions
 - [Ruby on Rails](https://github.com/rails/rails/tree/master/.github/workflows)
