@@ -53,6 +53,7 @@
 - [checkerframework](https://github.com/typetools/checker-framework)
 - [Arquillian](http://arquillian.org/)
 - [mockserver](https://github.com/mock-server/mockserver)
+- [Square mockwebserver](https://square.github.io/okhttp/4.x/mockwebserver/okhttp3.mockwebserver/)
 
 # Articles
 - [custom fluent assertions with AssertJ](https://blog.tratif.com/2018/01/16/custom-fluent-assertions-with-assertj/)
