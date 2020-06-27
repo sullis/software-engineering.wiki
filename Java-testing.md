@@ -51,6 +51,7 @@
 - [ScalaTest](https://www.scalatest.org/)
 - [munit](https://github.com/scalameta/munit)
 - [checkerframework](https://github.com/typetools/checker-framework)
+- [Arquillian](http://arquillian.org/)
 
 # Articles
 - [custom fluent assertions with AssertJ](https://blog.tratif.com/2018/01/16/custom-fluent-assertions-with-assertj/)
