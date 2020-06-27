@@ -1,6 +1,7 @@
 
 - https://github.com/wildfly/wildfly-operator
 - https://github.com/instana/instana-agent-operator
+- https://github.com/ContainerSolutions/externalsecret-operator
 - https://github.com/ContainerSolutions/java-operator-sdk
 
 # Presentations
