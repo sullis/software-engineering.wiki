@@ -18,4 +18,5 @@
 ## Video
 - [Refactoring: Second Edition – A Conversation with Martin Fowler](https://www.youtube.com/watch?v=gcSh-yXaXVs) (January 2019)
 - [Pyramid of Refactoring](https://www.youtube.com/watch?v=utud3xOFt3E) (GeeCon 2019)
+- [Refactoring to Immutability](https://www.youtube.com/watch?v=APUCMSPiNh4) - Kevlin Henney (January 2018)
 
