@@ -15,7 +15,7 @@
 
 [[images/refactoring/refactoring-tweet-kent-beck-ddd-europe-february-2020.png]]
 
-## Pyramid of Refactoring
-
-[GeeCon 2019](https://www.youtube.com/watch?v=utud3xOFt3E)
+## Video
+- [Refactoring: Second Edition – A Conversation with Martin Fowler](https://www.youtube.com/watch?v=gcSh-yXaXVs) (January 2019)
+- [Pyramid of Refactoring](https://www.youtube.com/watch?v=utud3xOFt3E) (GeeCon 2019)
 
