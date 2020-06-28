@@ -43,7 +43,7 @@
 * [Why Open Source Dependencies Are Your Blind Spot?](https://resources.whitesourcesoftware.com/blog-whitesource/why-open-source-dependencies-are-your-blind-spot)
 
 # Videos
-* [Dependency Hell](https://www.youtube.com/watch?v=VNqmHJtItCs) at Netflix
+* [Dependency Hell](https://www.youtube.com/watch?v=VNqmHJtItCs) - Mike McGarr (Netflix)
 * [Taming Dependency Hell](https://www.infoq.com/presentations/microservices-dependencies/) - Mike Bryzek
 * [Surviving Dependency Hell with Maven](https://www.youtube.com/watch?v=oQNpMSyge84) - Robert Scholte and Ray Tsang, JNation 2020
 * [Scala Steward](https://www.youtube.com/watch?v=TTxy_daMPUQ) at VRBO
