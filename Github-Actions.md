@@ -36,7 +36,7 @@
 - [micronaut-core](https://github.com/micronaut-projects/micronaut-core/tree/1.3.x/.github/workflows)
 - [spinnaker](https://github.com/spinnaker/kork/tree/master/.github/workflows)
 - [testcontainers-java](https://github.com/testcontainers/testcontainers-java/tree/master/.github/workflows)
-- [assertj-core](https://github.com/joel-costigliola/assertj-core/tree/master/.github/workflows)
+- [assertj-core](https://github.com/joel-costigliola/assertj-core/tree/main/.github/workflows)
 - [munit](https://github.com/scalameta/munit/tree/master/.github/workflows)
 - [guardrail](https://github.com/twilio/guardrail/tree/master/.github/workflows)
 - [kubernetes-client-java](https://github.com/kubernetes-client/java/tree/master/.github/workflows)
