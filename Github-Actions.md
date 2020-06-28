@@ -43,6 +43,7 @@
 - [sonarqube](https://github.com/SonarSource/sonarqube/tree/master/.github/workflows)
 - [Apache Spark](https://github.com/apache/spark/tree/master/.github/workflows)
 - [Apache Pulsar](https://github.com/apache/pulsar/tree/master/.github/workflows)
+- [maven-surefire-plugin](https://github.com/apache/maven-surefire/tree/master/.github/workflows)
 - [ArgoCD](https://github.com/argoproj/argo-cd/tree/master/.github/workflows)
 
 
