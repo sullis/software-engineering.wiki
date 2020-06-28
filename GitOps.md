@@ -8,5 +8,4 @@
 # Presentations
 - [Everything You Need To Become a GitOps Ninja](https://www.youtube.com/watch?v=r50tRQjisxw)
 - [Introducing Flux CD](https://www.youtube.com/watch?v=u8usjpl3jWM)
-
-
+- [Deep Dive: Flux the GitOps Operator for Kubernetes](https://www.youtube.com/watch?v=Fs_Oz-RzWWI)
