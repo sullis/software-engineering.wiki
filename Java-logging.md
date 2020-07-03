@@ -12,6 +12,9 @@
 - [grizzled-slf4j](http://software.clapper.org/grizzled-slf4j/)
 - [logstage](https://izumi.7mind.io/logstage/)
 
+# Articles
+- [Using RingBuffer logging](http://www.exampler.com/writing/ring-buffer.pdf)
+
 # Benchmarks
 - [Java-Logging-Framework-Benchmark](https://github.com/8bitbuddhist/Java-Logging-Framework-Benchmark)
 
