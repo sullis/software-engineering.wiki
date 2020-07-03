@@ -12,6 +12,7 @@
 - [Continuous Delivery for Legacy Code](https://www.youtube.com/watch?v=AaexmSPQVpU) - Richard Gross, BuildStuff 2019
 
 # Articles
+- [AWS: Automating safe, hands-off deployments](https://aws.amazon.com/builders-library/automating-safe-hands-off-deployments/) - Clare Liguori
 - [AWS: Going faster with Continuous Delivery](https://aws.amazon.com/builders-library/going-faster-with-continuous-delivery/)
 - [AWS: Move fast in the right direction](https://etherealbits.com/2019/01/move-fast-in-the-right-direction/)
 - [Managed Delivery: Evolving Continuous Delivery at Netflix](https://blog.spinnaker.io/managed-delivery-evolving-continuous-delivery-at-netflix-eb74877fb33c)
