@@ -10,3 +10,7 @@
 - [scala-logging](https://github.com/lightbend/scala-logging)
 - [grizzled-slf4j](http://software.clapper.org/grizzled-slf4j/)
 - [logstage](https://izumi.7mind.io/logstage/)
+
+# Benchmarks
+- [Java-Logging-Framework-Benchmark](https://github.com/8bitbuddhist/Java-Logging-Framework-Benchmark)
+
