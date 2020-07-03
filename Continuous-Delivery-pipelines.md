@@ -13,6 +13,7 @@
 
 # Articles
 - [AWS: Automating safe, hands-off deployments](https://aws.amazon.com/builders-library/automating-safe-hands-off-deployments/) - Clare Liguori
+- [AWS: Ensuring rollback safety during deployments](https://aws.amazon.com/builders-library/ensuring-rollback-safety-during-deployments/)
 - [AWS: Going faster with Continuous Delivery](https://aws.amazon.com/builders-library/going-faster-with-continuous-delivery/)
 - [AWS: Move fast in the right direction](https://etherealbits.com/2019/01/move-fast-in-the-right-direction/)
 - [Managed Delivery: Evolving Continuous Delivery at Netflix](https://blog.spinnaker.io/managed-delivery-evolving-continuous-delivery-at-netflix-eb74877fb33c)
