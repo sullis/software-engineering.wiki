@@ -4,6 +4,7 @@
 * [dependencyConvergence](https://maven.apache.org/enforcer/enforcer-rules/dependencyConvergence.html) rule in the maven-enforcer-plugin
 * [bannedDependencies](https://maven.apache.org/enforcer/enforcer-rules/bannedDependencies.html) rule in the maven-enforcer-plugin
 * [duplicate-finder-maven-plugin](https://github.com/basepom/duplicate-finder-maven-plugin)
+* [versions-maven-plugin](http://www.mojohaus.org/versions-maven-plugin/)
 * [missinglink-plugin](https://github.com/spotify/missinglink)
 * [mima-maven-plugin](https://github.com/kelnos/mima-maven-plugin)
 * [sbt-updates](https://github.com/rtimush/sbt-updates)
