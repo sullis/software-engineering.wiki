@@ -4,7 +4,6 @@
 - [logback](http://logback.qos.ch/)
 - [log4j v2](https://logging.apache.org/log4j/2.x/)
 - [Google flogger](https://github.com/google/flogger)
-- [blindsight](https://tersesystems.github.io/blindsight/)
 - [terse-logback](https://github.com/tersesystems/terse-logback)
 
 # Scala libraries
@@ -12,6 +11,7 @@
 - [log4s](https://github.com/Log4s/log4s)
 - [scala-logging](https://github.com/lightbend/scala-logging)
 - [grizzled-slf4j](http://software.clapper.org/grizzled-slf4j/)
+- [blindsight](https://tersesystems.github.io/blindsight/)
 - [logstage](https://izumi.7mind.io/logstage/)
 
 # Articles
