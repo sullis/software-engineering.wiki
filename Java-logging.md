@@ -3,6 +3,7 @@
 - [slf4j](https://slf4j.org)
 - [logback](http://logback.qos.ch/)
 - [log4j v2](https://logging.apache.org/log4j/2.x/)
+- [blindsight](https://tersesystems.github.io/blindsight/)
 - [terse-logback](https://github.com/tersesystems/terse-logback)
 
 # Scala libraries
@@ -13,6 +14,7 @@
 - [logstage](https://izumi.7mind.io/logstage/)
 
 # Articles
+- [why I wrote a logging library](https://tersesystems.com/blog/2020/05/26/why-i-wrote-a-logging-library/)
 - [Using RingBuffer logging to help find bugs](http://www.exampler.com/writing/ring-buffer.pdf)
 
 # Benchmarks
