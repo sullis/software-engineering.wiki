@@ -13,7 +13,7 @@
 - [logstage](https://izumi.7mind.io/logstage/)
 
 # Articles
-- [Using RingBuffer logging](http://www.exampler.com/writing/ring-buffer.pdf)
+- [Using RingBuffer logging to help find bugs](http://www.exampler.com/writing/ring-buffer.pdf)
 
 # Benchmarks
 - [Java-Logging-Framework-Benchmark](https://github.com/8bitbuddhist/Java-Logging-Framework-Benchmark)
