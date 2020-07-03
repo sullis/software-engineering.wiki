@@ -3,6 +3,7 @@
 - [slf4j](https://slf4j.org)
 - [logback](http://logback.qos.ch/)
 - [log4j v2](https://logging.apache.org/log4j/2.x/)
+- [Google flogger](https://github.com/google/flogger)
 - [blindsight](https://tersesystems.github.io/blindsight/)
 - [terse-logback](https://github.com/tersesystems/terse-logback)
 
