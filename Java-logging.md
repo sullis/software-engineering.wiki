@@ -17,6 +17,7 @@
 - [twitter-logging](https://github.com/twitter/util/tree/develop/util-logging/src/main/scala/com/twitter/logging)
 
 # Articles
+- [a taxonomy of logging](https://tersesystems.com/blog/2020/03/10/a-taxonomy-of-logging/)
 - [Logging costs](https://tersesystems.com/blog/2019/06/03/application-logging-in-java-part-6/)
 - [Targeted Diagnostic Logging in Production](https://tersesystems.com/blog/2019/07/22/targeted-diagnostic-logging-in-production/)
 - [why I wrote a logging library](https://tersesystems.com/blog/2020/05/26/why-i-wrote-a-logging-library/)
