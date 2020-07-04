@@ -23,4 +23,5 @@
 
 # Benchmarks
 - [Java-Logging-Framework-Benchmark](https://github.com/8bitbuddhist/Java-Logging-Framework-Benchmark)
+- [Blindsight Benchmarks](https://tersesystems.github.io/blindsight/performance/benchmarks.html)
 
