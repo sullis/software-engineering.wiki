@@ -16,6 +16,7 @@
 - [logstage](https://izumi.7mind.io/logstage/)
 
 # Articles
+- [Targeted Diagnostic Logging in Production](https://tersesystems.com/blog/2019/07/22/targeted-diagnostic-logging-in-production/)
 - [why I wrote a logging library](https://tersesystems.com/blog/2020/05/26/why-i-wrote-a-logging-library/)
 - [Using RingBuffer logging to help find bugs](http://www.exampler.com/writing/ring-buffer.pdf)
 
