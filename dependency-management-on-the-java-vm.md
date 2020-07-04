@@ -49,7 +49,7 @@
 * [Dependency Hell](https://www.youtube.com/watch?v=VNqmHJtItCs) - Mike McGarr (Netflix)
 * [Taming Dependency Hell](https://www.infoq.com/presentations/microservices-dependencies/) - Mike Bryzek
 * [Surviving Dependency Hell with Maven](https://www.youtube.com/watch?v=oQNpMSyge84) - Robert Scholte and Ray Tsang, JNation 2020
-* [Scala Steward](https://www.youtube.com/watch?v=TTxy_daMPUQ) at VRBO
+* [Scala Steward](https://www.youtube.com/watch?v=TTxy_daMPUQ) at VRBO - Jeff Martin
 
 # Related topics
 * [[binary coupling|binary-coupling]]
