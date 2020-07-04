@@ -17,6 +17,7 @@
 
 # Dependency management systems
 * [Dependabot](https://github.blog/2019-01-31-keep-your-dependencies-secure-and-up-to-date-with-github-and-dependabot/)
+* [Dependabot v2](https://github.blog/2020-06-01-keep-all-your-packages-up-to-date-with-dependabot/)
 * [dependency](https://github.com/flowcommerce/dependency) from Flow Commerce
 * [Scala Steward](https://github.com/fthomas/scala-steward)
 * [updatebot](https://github.com/jenkins-x/updatebot)
