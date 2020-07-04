@@ -3,6 +3,7 @@
 - [MutabilityDetector](http://mutabilitydetector.org/)
 
 # Java immutability presentations
+- [The Power and Practicality of Immutability](https://www.youtube.com/watch?v=FQERMVABRrQ) - Venkat Subramaniam (2018)
 - [Immutable collections](https://www.youtube.com/watch?v=E1RXMCQ7k9g) - Paul Sandoz (2017)
 - [Immutable collections](https://www.youtube.com/watch?v=pUXeNAeyY34) - Michael Steindorfer (2016)
 
