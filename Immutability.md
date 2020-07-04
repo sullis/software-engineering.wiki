@@ -1,5 +1,6 @@
 
 # Java immutability libraries
+- [Immutables project](https://immutables.github.io/)
 - [MutabilityDetector](http://mutabilitydetector.org/)
 
 # Java immutability presentations
