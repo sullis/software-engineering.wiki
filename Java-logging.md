@@ -12,6 +12,7 @@
 - [scala-logging](https://github.com/lightbend/scala-logging)
 - [grizzled-slf4j](http://software.clapper.org/grizzled-slf4j/)
 - [blindsight](https://tersesystems.github.io/blindsight/)
+- [zio-logging](https://github.com/zio/zio-logging)
 - [logstage](https://izumi.7mind.io/logstage/)
 
 # Articles
