@@ -9,4 +9,6 @@
 - [Immutable collections](https://www.youtube.com/watch?v=E1RXMCQ7k9g) - Paul Sandoz (2017)
 - [Immutable collections](https://www.youtube.com/watch?v=pUXeNAeyY34) - Michael Steindorfer (2016)
 
-
+# Java tutorial
+- [immutable objects](https://docs.oracle.com/javase/tutorial/essential/concurrency/immutable.html)
+- [A Strategy for Defining Immutable Objects](https://docs.oracle.com/javase/tutorial/essential/concurrency/imstrat.html)
