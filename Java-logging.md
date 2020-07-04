@@ -14,6 +14,7 @@
 - [blindsight](https://tersesystems.github.io/blindsight/)
 - [zio-logging](https://github.com/zio/zio-logging)
 - [logstage](https://izumi.7mind.io/logstage/)
+- [twitter-logging](https://github.com/twitter/util/tree/develop/util-logging/src/main/scala/com/twitter/logging)
 
 # Articles
 - [Targeted Diagnostic Logging in Production](https://tersesystems.com/blog/2019/07/22/targeted-diagnostic-logging-in-production/)
