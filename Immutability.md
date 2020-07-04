@@ -1,5 +1,6 @@
 
 # Java immutability libraries
+- [Google AutoValue](https://github.com/google/auto/tree/master/value)
 - [Immutables project](https://immutables.github.io/)
 - [MutabilityDetector](http://mutabilitydetector.org/)
 
