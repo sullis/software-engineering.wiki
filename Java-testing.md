@@ -13,6 +13,8 @@
 - [Beyond Selenium](https://www.youtube.com/watch?v=1m2AcmiEdpI)
 - [ZIO Test](https://www.youtube.com/watch?v=qDFfVinjDPQ)
 - [Mutation Testing for Java](https://www.youtube.com/watch?v=LoFJajoJQ2g) - Henry Coles at GOTO Copenhagen 2019
+- [Migrating from JUnit 4 to JUnit 5](https://www.youtube.com/watch?v=F8UTTTDtbH0)
+
 
 # Kent Beck Test Desiderata
 1. [Behavior](https://www.youtube.com/watch?v=5LOdKDqdWYU)
