@@ -4,6 +4,7 @@
 - [Martin Fowler: dependency injection](https://martinfowler.com/articles/injection.html)
 - [Inversion of Control history](http://picocontainer.com/inversion-of-control-history.html)
 - [ZIO environment meets constructor-based dependency injection](https://blog.softwaremill.com/zio-environment-meets-constructor-based-dependency-injection-6a13de6e000)
+- [Promoting constructor over field injection](https://lkrnac.net/blog/2014/02/promoting-constructor-field-injection/)
 
 # Video
 
