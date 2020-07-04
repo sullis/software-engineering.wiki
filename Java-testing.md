@@ -47,6 +47,7 @@
 - [strikt](https://github.com/robfletcher/strikt) (Kotlin)
 - [junit-dataprovider](https://github.com/TNG/junit-dataprovider)
 - [junit-toolbox](https://github.com/MichaelTamm/junit-toolbox)
+- [JUnitParams](https://github.com/Pragmatists/JUnitParams)
 - [database-rider](https://github.com/database-rider/database-rider)
 - [ArchUnit](https://github.com/TNG/ArchUnit)
 - [checkerframework](https://github.com/typetools/checker-framework)
