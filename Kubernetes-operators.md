@@ -3,6 +3,7 @@
 - https://github.com/instana/instana-agent-operator
 - https://github.com/ContainerSolutions/externalsecret-operator
 - https://github.com/ContainerSolutions/java-operator-sdk
+- [freya](https://github.com/novakov-alexey/freya) - Scala Kubernetes operator
 
 # Presentations
 - [Writing a Kubernetes Operator in Java](https://www.youtube.com/watch?v=Q9nuMJ6usFY) - Devoxx 2019
