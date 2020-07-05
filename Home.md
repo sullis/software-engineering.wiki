@@ -1,5 +1,6 @@
 
 * [[dependency management on the Java VM|dependency-management-on-the-java-vm]]
+* [[books|books]]
 * [[debugging|debugging]]
 * [[binary coupling|binary-coupling]]
 * [[refactoring|refactoring]]
