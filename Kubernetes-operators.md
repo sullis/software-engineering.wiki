@@ -3,6 +3,7 @@
 - https://github.com/instana/instana-agent-operator
 - https://github.com/ContainerSolutions/externalsecret-operator
 - https://github.com/ContainerSolutions/java-operator-sdk
+- [abstract-operator](https://github.com/jvm-operators/abstract-operator) (Java)
 - [freya](https://github.com/novakov-alexey/freya) - Scala Kubernetes operator
 
 # Presentations
