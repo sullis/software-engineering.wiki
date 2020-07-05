@@ -56,6 +56,7 @@
 - [Arquillian](http://arquillian.org/)
 - [mockserver](https://github.com/mock-server/mockserver)
 - [Square mockwebserver](https://square.github.io/okhttp/4.x/mockwebserver/okhttp3.mockwebserver/)
+- [vavr-test](https://github.com/vavr-io/vavr-test)
 - [ScalaTest](https://www.scalatest.org/) (Scala)
 - [munit](https://github.com/scalameta/munit) (Scala)
 
