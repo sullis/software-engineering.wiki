@@ -1,10 +1,10 @@
 
 - [java-operator-sdk](https://github.com/ContainerSolutions/java-operator-sdk)
 - [abstract-operator](https://github.com/jvm-operators/abstract-operator) (Java)
-- [freya](https://github.com/novakov-alexey/freya) - Scala Kubernetes operator
-- https://github.com/wildfly/wildfly-operator
+- [freya](https://github.com/novakov-alexey/freya) (Scala)
+- [wildfly-operator](https://github.com/wildfly/wildfly-operator)
 - [instana-agent-operator](https://github.com/instana/instana-agent-operator) (Java)
-- https://github.com/ContainerSolutions/externalsecret-operator
+- [externalsecret-operator](https://github.com/ContainerSolutions/externalsecret-operator)
 - [dba-operator](https://github.com/quay/dba-operator)
 
 # Presentations
