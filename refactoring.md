@@ -28,5 +28,7 @@
 # Open source libraries
 - [OpenRewrite: rewrite](https://github.com/openrewrite/rewrite)
 - [scalafix](https://github.com/scalacenter/scalafix)
+- [jscodeshift](https://github.com/facebook/jscodeshift)
+
 
 
