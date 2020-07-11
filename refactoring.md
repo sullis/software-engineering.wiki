@@ -20,6 +20,7 @@
 - [Safe Refactoring](https://www.youtube.com/watch?v=j2n48chmjq4) (October 2019)
 - [Pyramid of Refactoring](https://www.youtube.com/watch?v=utud3xOFt3E) (GeeCon 2019)
 - [Refactoring to Immutability](https://www.youtube.com/watch?v=APUCMSPiNh4) - Kevlin Henney (January 2018)
+- [Distributed Refactoring](https://www.youtube.com/watch?v=QxlI_4s3wvU) - Jon Schneider, Gradle Summit 2017
 - [The Art of Refactoring](https://www.youtube.com/watch?v=sxSc4UqtqQA) - 2016
 - [Workflows of Refactoring](https://www.youtube.com/watch?v=vqEg37e4Mkw) - Martin Fowler, OOP2014
 
