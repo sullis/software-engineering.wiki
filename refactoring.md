@@ -21,6 +21,7 @@
 - [Pyramid of Refactoring](https://www.youtube.com/watch?v=utud3xOFt3E) (GeeCon 2019)
 - [Refactoring to Immutability](https://www.youtube.com/watch?v=APUCMSPiNh4) - Kevlin Henney (January 2018)
 - [The Art of Refactoring](https://www.youtube.com/watch?v=sxSc4UqtqQA) - 2016
+- [Workflows of Refactoring](https://www.youtube.com/watch?v=vqEg37e4Mkw) - Martin Fowler, OOP2014
 
 
 
