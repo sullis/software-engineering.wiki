@@ -60,6 +60,7 @@
 - [Arquillian](http://arquillian.org/)
 - [test-retry-gradle-plugin](https://github.com/gradle/test-retry-gradle-plugin)
 - [mockserver](https://github.com/mock-server/mockserver)
+- [livestub](https://github.com/softwaremill/livestub) (Scala)
 - [Square mockwebserver](https://square.github.io/okhttp/4.x/mockwebserver/okhttp3.mockwebserver/)
 - [vavr-test](https://github.com/vavr-io/vavr-test)
 - [ScalaTest](https://www.scalatest.org/) (Scala)
