@@ -15,3 +15,4 @@
 - [Refactoring (2nd edition)](https://martinfowler.com/books/refactoring.html) - Martin Fowler
 - [A Philosophy of Software Design](https://www.amazon.com/Philosophy-Software-Design-John-Ousterhout/dp/1732102201) - John Ousterhout
 - [Effective Java](https://www.amazon.com/Effective-Java-Joshua-Bloch/dp/0134685997) - Joshua Bloch
+- [Release It! (2nd edition)](https://www.oreilly.com/library/view/release-it-2nd/9781680504552/) - Michael Nygard
