@@ -15,6 +15,8 @@
 * [Futures: Twitter vs Scala](https://www.youtube.com/watch?v=jiYe-LdPrS0)
 * [Making Our Future Better](https://www.youtube.com/watch?v=5FTJUUoT6y4) -- Viktor Klang, Scala Days Lausanne 2019
 * [Upgrade Your Future](https://www.youtube.com/watch?v=USgfku1h7Hw) -- Scala Russia 28.09.2019
+* [CompletableFuture](https://www.youtube.com/watch?v=9ueIL0SwEWI) - Venkat Subramaniam, 2018
+* [Java's CompletableFuture](https://www.youtube.com/watch?v=Mvis0zdNyBc) - Victor Grazi, NYJavaSIG July 2020
 
 # Articles
 * [Effective Scala: Futures](https://twitter.github.io/effectivescala/#Twitter's%20standard%20libraries-Futures)
