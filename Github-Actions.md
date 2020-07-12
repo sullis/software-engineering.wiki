@@ -22,6 +22,7 @@
 - [SonarCloud Action](https://github.com/SonarSource/sonarcloud-github-action)
 - [AWS Chalice Action](https://github.com/5tigerjelly/chalice-action)
 - [dep-tree-diff-action](https://github.com/wildfly/dep-tree-diff-action)
+- [rollbar-github-deploy-action](https://github.com/rollbar/github-deploy-action)
 
 # Articles
 - [GitHub Actions advent calendar](https://www.edwardthomson.com/blog/github_actions_advent_calendar.html)
