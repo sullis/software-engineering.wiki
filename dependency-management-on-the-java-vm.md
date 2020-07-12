@@ -44,6 +44,7 @@
 * [Maven: Discovering Dependency Conflicts](https://blog.mafr.de/2014/08/30/maven-discovering-dependency-conflicts/)
 * [Resolving dependency conflicts in maven](https://immutables.pl/2015/03/30/resolving-dependency-conflicts-in-maven/)
 * [Gradle: managing transitive dependencies](https://docs.gradle.org/current/userguide/managing_transitive_dependencies.html)
+* [Gradle: smarter dependency downgrades](https://blog.gradle.org/version-downgrade)
 * [Why Open Source Dependencies Are Your Blind Spot?](https://resources.whitesourcesoftware.com/blog-whitesource/why-open-source-dependencies-are-your-blind-spot)
 
 # Videos
