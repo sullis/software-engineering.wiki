@@ -11,6 +11,7 @@
 - [Accelerating cloud native deployment with GitHub Actions and AWS](https://www.youtube.com/watch?v=rOaShvTmZFk) - GitHub Satellite 2020
 - [Continuous Integration with GitHub Actions](https://www.youtube.com/watch?v=cyh8DU2QPzg) - GitHub Satellite 2020
 - [Continuous Delivery with GitHub Actions](https://www.youtube.com/watch?v=PYsZeFTdJ50) - GitHub Satellite 2020
+- [Using GitHub Actions and HashiCorp Terraform](https://www.youtube.com/watch?v=7P9JDf4Lc0Y) - GitHub Satellite 2020
 
 
 # Actions
