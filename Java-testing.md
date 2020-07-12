@@ -69,7 +69,6 @@
 # Articles
 - [custom fluent assertions with AssertJ](https://blog.tratif.com/2018/01/16/custom-fluent-assertions-with-assertj/)
 - [Gradle: flaky test mitigation](https://blog.gradle.org/gradle-flaky-test-retry-plugin)
-- [Gradle: smarter dependency downgrades](https://blog.gradle.org/version-downgrade)
 
 # Timeouts
 - [JUnit 5: Timeout](https://junit.org/junit5/docs/current/api/org.junit.jupiter.api/org/junit/jupiter/api/Timeout.html)
