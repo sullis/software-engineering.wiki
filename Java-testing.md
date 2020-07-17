@@ -51,6 +51,7 @@
 - [java-power-assert](https://github.com/jkschneider/java-power-assert)
 - [opentest4j](https://github.com/ota4j-team/opentest4j)
 - [strikt](https://github.com/robfletcher/strikt) (Kotlin)
+- [junit-platform-maven-plugin](https://github.com/sormuras/junit-platform-maven-plugin)
 - [junit-dataprovider](https://github.com/TNG/junit-dataprovider)
 - [junit-toolbox](https://github.com/MichaelTamm/junit-toolbox)
 - [JUnitParams](https://github.com/Pragmatists/JUnitParams)
