@@ -26,9 +26,10 @@
 - [Workflows of Refactoring](https://www.youtube.com/watch?v=vqEg37e4Mkw) - Martin Fowler, OOP2014
 
 # Open source libraries
-- [OpenRewrite: rewrite](https://github.com/openrewrite/rewrite)
-- [scalafix](https://github.com/scalacenter/scalafix)
-- [jscodeshift](https://github.com/facebook/jscodeshift)
+- [OpenRewrite: rewrite](https://github.com/openrewrite/rewrite) (Java)
+- [scalafix](https://github.com/scalacenter/scalafix) (Scala)
+- [jscodeshift](https://github.com/facebook/jscodeshift) (JavaScript)
+- [retrie](https://github.com/facebookincubator/retrie/) (Haskell)
 
 
 
