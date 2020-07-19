@@ -30,6 +30,8 @@
 - [scalafix](https://github.com/scalacenter/scalafix) (Scala)
 - [jscodeshift](https://github.com/facebook/jscodeshift) (JavaScript)
 - [retrie](https://github.com/facebookincubator/retrie/) (Haskell)
+- [RefactoringMiner](https://github.com/tsantalis/RefactoringMiner) (Java)
+- [RefactorInsight](https://github.com/JetBrains-Research/refactorinsight) (Java)
 
 # Articles
 - [Refactoring Large Haskell Codebases Using Facebook Retrie](https://www.infoq.com/news/2020/07/retrie-haskell-refactoring-tool/)
