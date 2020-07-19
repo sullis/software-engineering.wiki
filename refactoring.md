@@ -33,3 +33,7 @@
 
 # Articles
 - [Refactoring Large Haskell Codebases Using Facebook Retrie](https://www.infoq.com/news/2020/07/retrie-haskell-refactoring-tool/)
+
+# Books
+- [Refactoring - Ruby Edition](https://www.oreilly.com/library/view/refactoring-ruby-edition/9780321603968/)
+
