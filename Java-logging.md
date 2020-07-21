@@ -7,6 +7,7 @@
 - [terse-logback](https://github.com/tersesystems/terse-logback)
 - [rewrite-logging](https://github.com/openrewrite/rewrite-logging)
 - [blitz4j](https://github.com/Netflix/blitz4j)
+- [logback-throttling-appender](https://github.com/dropwizard/logback-throttling-appender)
 
 # Scala libraries
 - [gfc-logging](https://github.com/gfc-collective/gfc-logging)
