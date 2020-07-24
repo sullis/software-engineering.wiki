@@ -6,6 +6,7 @@
 - [instana-agent-operator](https://github.com/instana/instana-agent-operator) (Java)
 - [externalsecret-operator](https://github.com/ContainerSolutions/externalsecret-operator)
 - [dba-operator](https://github.com/quay/dba-operator)
+- [operator-framework](https://github.com/operator-framework)
 
 # Presentations
 - [Writing a Kubernetes Operator in Java](https://www.youtube.com/watch?v=Q9nuMJ6usFY) - Devoxx 2019
