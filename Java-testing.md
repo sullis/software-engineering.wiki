@@ -15,6 +15,7 @@
 - [Migrating from JUnit 4 to JUnit 5](https://www.youtube.com/watch?v=F8UTTTDtbH0)
 - [Your test coverage is a lie](https://www.youtube.com/watch?v=h_DBFHWn3YE)
 - [Preventing Flaky Tests from Ruining your Test Suite](https://www.youtube.com/watch?v=ZImLqExZ4B0) - Eric Wendelin
+- [MUnit testing framework](https://www.youtube.com/watch?v=_2qdZNKlNbM) (Scala)
 - [Beyond Selenium](https://www.youtube.com/watch?v=1m2AcmiEdpI)
 
 
