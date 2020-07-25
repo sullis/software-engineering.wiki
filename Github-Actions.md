@@ -37,7 +37,6 @@
 - [eclipse-collections](https://github.com/eclipse/eclipse-collections/tree/master/.github/workflows)
 - [swagger-core](https://github.com/swagger-api/swagger-core/tree/master/.github/workflows)
 - [dropwizard](https://github.com/dropwizard/dropwizard/tree/master/.github/workflows)
-- [argo-rollouts](https://github.com/argoproj/argo-rollouts/tree/master/.github/workflows)
 - [micronaut-core](https://github.com/micronaut-projects/micronaut-core/tree/master/.github/workflows)
 - [spinnaker](https://github.com/spinnaker/kork/tree/master/.github/workflows)
 - [testcontainers-java](https://github.com/testcontainers/testcontainers-java/tree/master/.github/workflows)
@@ -50,6 +49,7 @@
 - [Apache Pulsar](https://github.com/apache/pulsar/tree/master/.github/workflows)
 - [maven-surefire-plugin](https://github.com/apache/maven-surefire/tree/master/.github/workflows)
 - [ArgoCD](https://github.com/argoproj/argo-cd/tree/master/.github/workflows)
+- [argo-rollouts](https://github.com/argoproj/argo-rollouts/tree/master/.github/workflows)
 
 
 
