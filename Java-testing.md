@@ -16,6 +16,7 @@
 - [Migrating from JUnit 4 to JUnit 5](https://www.youtube.com/watch?v=F8UTTTDtbH0)
 - [Your test coverage is a lie](https://www.youtube.com/watch?v=h_DBFHWn3YE)
 - [The Clean Code Talks -- Unit Testing](https://www.youtube.com/watch?v=wEhu57pih5w) - Misko Hevery, Google Tech Talks (October 2008) 
+- [How to write clean testable code](https://www.youtube.com/watch?v=XcT4yYu_TTs) - Miško Hevery, Google Tech Talks (December 2010)
 - [Preventing Flaky Tests from Ruining your Test Suite](https://www.youtube.com/watch?v=ZImLqExZ4B0) - Eric Wendelin
 - [Much ado about testing](https://www.youtube.com/watch?v=Jhzc7fxY5lw) (Scala)
 - [MUnit testing framework](https://www.youtube.com/watch?v=_2qdZNKlNbM) (Scala)
