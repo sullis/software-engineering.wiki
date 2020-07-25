@@ -3,13 +3,13 @@
 - [Effective Unit Testing](https://www.youtube.com/watch?v=fr1E9aVnBxw) - Elliotte Rusty Harold
 - [Testing Legacy Code](https://www.youtube.com/watch?v=cjxXv0eifhY) - Elliotte Rusty Harold
 - [Using Developer Testing to Boost the Quality of Your Code](https://www.youtube.com/watch?v=pUmW3oHzmZQ) - Alexander Tarlinder, GeeCON 2018
-- [Writing Awesome Unit Tests](https://www.youtube.com/watch?v=F8Gc8Nwf0yk) -- Jeroen Mols, Devoxx Belgium 2018
+- [Writing Awesome Unit Tests](https://www.youtube.com/watch?v=F8Gc8Nwf0yk) - Jeroen Mols, Devoxx Belgium 2018
 - [Cleaner tests with Mockito 2](https://www.youtube.com/watch?v=Rl7g0duuDkU) - Szczepan Faber
 - [Tests that talk (maintainable, readable tests)](https://www.youtube.com/watch?v=g_LLwXtF8jI) - James McGivern
 - [Integration Testing with Docker and Testcontainers](https://www.youtube.com/watch?v=L_i61qTg510) - Kevin Wittek at Devoxx UK 2019
 - [Testcontainers: a year-in-review](https://www.youtube.com/watch?v=YS0Xq6r9ChM) - Sergei Egorov at GeeCON 2019
 - [Stopping entropy with ArchUnit](https://www.youtube.com/watch?v=AOKqpnCDtWU) - Alexander Schwartz
-- [ScalaTest: you're asserting it wrong](https://www.youtube.com/watch?v=rRdswvatT7o) --  - Jacek Kunicki, Scalar 2019
+- [ScalaTest: you're asserting it wrong](https://www.youtube.com/watch?v=rRdswvatT7o) - Jacek Kunicki, Scalar 2019
 - [JSON test assertions](https://www.youtube.com/watch?v=XOUo3JT-l8I) - Paweł Mikołajczyk
 - [ZIO Test](https://www.youtube.com/watch?v=qDFfVinjDPQ) - Adam Fraser: Scala in the City Conference (2020)
 - [Mutation Testing for Java](https://www.youtube.com/watch?v=LoFJajoJQ2g) - Henry Coles at GOTO Copenhagen 2019
