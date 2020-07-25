@@ -37,6 +37,7 @@
 - [eclipse-collections](https://github.com/eclipse/eclipse-collections/tree/master/.github/workflows)
 - [swagger-core](https://github.com/swagger-api/swagger-core/tree/master/.github/workflows)
 - [dropwizard](https://github.com/dropwizard/dropwizard/tree/master/.github/workflows)
+- [argo-rollouts](https://github.com/argoproj/argo-rollouts/tree/master/.github/workflows)
 - [micronaut-core](https://github.com/micronaut-projects/micronaut-core/tree/1.3.x/.github/workflows)
 - [spinnaker](https://github.com/spinnaker/kork/tree/master/.github/workflows)
 - [testcontainers-java](https://github.com/testcontainers/testcontainers-java/tree/master/.github/workflows)
