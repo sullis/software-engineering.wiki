@@ -16,6 +16,7 @@
 [[images/refactoring/refactoring-tweet-kent-beck-ddd-europe-february-2020.png]]
 
 ## Video
+- [Refactoring Legacy Code, part 1](https://www.youtube.com/watch?v=p-oWHEfXEVs) - Dave Farley (July 2020)
 - [Refactoring: Second Edition – A Conversation with Martin Fowler](https://www.youtube.com/watch?v=gcSh-yXaXVs) (January 2019)
 - [Safe Refactoring](https://www.youtube.com/watch?v=j2n48chmjq4) (October 2019)
 - [Pyramid of Refactoring](https://www.youtube.com/watch?v=utud3xOFt3E) (GeeCon 2019)
