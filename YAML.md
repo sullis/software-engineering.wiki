@@ -9,5 +9,6 @@
 - [YAML is for Computers. ksonnet is for Humans](https://www.youtube.com/watch?v=FjdS21McgpE) - Bryan Liles (KubeCon 2018)
 
 # YAML alternatives
+- [TOML](https://github.com/toml-lang/toml)
 - [jsonnet](https://github.com/google/jsonnet)
 - [tanka](https://github.com/grafana/tanka)
