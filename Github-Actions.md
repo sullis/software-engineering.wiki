@@ -31,6 +31,8 @@
 # Articles
 - [GitHub Actions advent calendar](https://www.edwardthomson.com/blog/github_actions_advent_calendar.html)
 - [Dependabot now updates your Actions workflows](https://github.blog/2020-06-25-dependabot-now-updates-your-actions-workflows/)
+- [Automating MySQL schema migrations with GitHub Actions](https://github.blog/2020-02-14-automating-mysql-schema-migrations-with-github-actions-and-more/)
+
 
 
 # Projects that use GitHub Actions
