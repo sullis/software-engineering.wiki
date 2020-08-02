@@ -11,4 +11,4 @@
 - [Deep Dive: Flux the GitOps Operator for Kubernetes](https://www.youtube.com/watch?v=Fs_Oz-RzWWI)
 - [How GitOps changes everything in CI/CD](https://www.youtube.com/watch?v=iiBXUW238TY) - Ádám Sándor (June 2020)
 - [GitOps - Operations by Pull Request](https://www.youtube.com/watch?v=BSqE2RqctNs) - KubeCon North America 2017
-
+- [Managing Helm Deployments with Gitops at CERN](https://www.youtube.com/watch?v=g9FQxzK9E_M) - KubeCon North America 2019
