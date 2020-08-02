@@ -77,6 +77,7 @@
 - [vavr-test](https://github.com/vavr-io/vavr-test)
 - [spring-cloud-contract](https://github.com/spring-cloud/spring-cloud-contract)
 - [ScalaTest](https://www.scalatest.org/) (Scala)
+- [ScalaCheck](https://www.scalacheck.org/) (Scala)
 - [munit](https://github.com/scalameta/munit) (Scala)
 
 # Articles
