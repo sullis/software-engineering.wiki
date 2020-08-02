@@ -10,6 +10,7 @@
 - [CI/CD in Light Speed with K8s and Argo CD](https://www.youtube.com/watch?v=OdzH82VpMwI) - Intuit, KubeCon North America 2018
 - [Controlling Pipeline Sprawl](https://www.youtube.com/watch?v=rZjwIroFmTA) - Angel Rivera, DeliveryConf 2020
 - [Continuous Delivery for Legacy Code](https://www.youtube.com/watch?v=AaexmSPQVpU) - Richard Gross, BuildStuff 2019
+- [Continuous Delivery at Spotify](https://www.youtube.com/watch?v=1nJb_c-wTK4) - Slava Kalmykov, January 2020
 
 # Articles
 - [AWS: Automating safe, hands-off deployments](https://aws.amazon.com/builders-library/automating-safe-hands-off-deployments/) - Clare Liguori
