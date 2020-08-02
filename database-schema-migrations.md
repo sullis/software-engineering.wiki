@@ -2,6 +2,7 @@
 
 - [schema-evolution-manager](https://github.com/mbryzek/schema-evolution-manager)
 - [FlywayDB](https://flywaydb.org/)
+- [skeema](https://github.com/skeema/skeema) - for MySQL tables
 - [dba-operator](https://github.com/quay/dba-operator) - Kubernetes
 
 # Presentations
