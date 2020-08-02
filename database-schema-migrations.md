@@ -4,3 +4,5 @@
 - [FlywayDB](https://flywaydb.org/)
 - [dba-operator](https://github.com/quay/dba-operator) - Kubernetes
 
+# Presentations
+- [Automating Schema Migrations with GitHub Actions](https://www.youtube.com/watch?v=xyMKhL75Vyg) - Shlomi Noach (FOSDEM 2020)
