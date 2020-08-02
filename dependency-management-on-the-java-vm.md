@@ -54,6 +54,9 @@
 * [Surviving Dependency Hell with Maven](https://www.youtube.com/watch?v=oQNpMSyge84) - Robert Scholte and Ray Tsang, JNation 2020
 * [Scala Steward](https://www.youtube.com/watch?v=TTxy_daMPUQ) at VRBO - Jeff Martin (2019)
 
+# GitHub Actions
+- [dependency-update.yml](https://github.com/micronaut-projects/micronaut-core/blob/master/.github/workflows/dependency-update.yml)
+
 # Related topics
 * [[binary coupling|binary-coupling]]
 
