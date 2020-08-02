@@ -43,6 +43,7 @@
 - [mockito](https://github.com/mockito/mockito)
 - [mockito-junit-jupiter](https://github.com/mockito/mockito/blob/release/3.x/subprojects/junit-jupiter/src/main/java/org/mockito/junit/jupiter/MockitoExtension.java)
 - [mockito-scala](https://github.com/mockito/mockito-scala)
+- [equalsverifier](https://github.com/jqno/equalsverifier)
 - [jazon](https://github.com/zendesk/jazon)
 - [JsonUnit](https://github.com/lukas-krecan/JsonUnit)
 - [JSONAssert](https://github.com/skyscreamer/JSONassert)
