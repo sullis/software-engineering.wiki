@@ -37,6 +37,7 @@
 
 # Projects that use GitHub Actions
 - [Ruby on Rails](https://github.com/rails/rails/tree/master/.github/workflows)
+- [rust-lang](https://blog.rust-lang.org/inside-rust/2020/07/23/rust-ci-is-moving-to-github-actions.html)
 - [git](https://github.com/git/git/tree/master/.github/workflows)
 - [junit5](https://github.com/junit-team/junit5/tree/main/.github/workflows)
 - [eclipse-collections](https://github.com/eclipse/eclipse-collections/tree/master/.github/workflows)
