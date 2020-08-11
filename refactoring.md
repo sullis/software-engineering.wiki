@@ -15,6 +15,13 @@
 
 [[images/refactoring/refactoring-tweet-kent-beck-ddd-europe-february-2020.png]]
 
+# Kent Beck: SB Changes article
+> there are two kinds of changes — behavior changes and structure changes.
+> Always be making one kind of change or the other, but never both at the same time.
+
+source: [SB Changes](https://medium.com/@kentbeck_7670/bs-changes-e574bc396aaa)
+
+
 ## Video
 - [Refactoring Legacy Code, part 1](https://www.youtube.com/watch?v=p-oWHEfXEVs) - Dave Farley (July 2020)
 - [Refactoring: Second Edition – A Conversation with Martin Fowler](https://www.youtube.com/watch?v=gcSh-yXaXVs) (January 2019)
@@ -25,12 +32,6 @@
 - [Distributed Refactoring at Netflix](https://youtu.be/k_mPS_1JpXM?t=1608) - Mike McGarr, Gradle Summit 2017
 - [The Art of Refactoring](https://www.youtube.com/watch?v=sxSc4UqtqQA) - Joshua Kerievsky, 2016
 - [Workflows of Refactoring](https://www.youtube.com/watch?v=vqEg37e4Mkw) - Martin Fowler, OOP2014
-
-# Kent Beck: SB Changes article
-> there are two kinds of changes — behavior changes and structure changes.
-> Always be making one kind of change or the other, but never both at the same time.
-
-source: [SB Changes](https://medium.com/@kentbeck_7670/bs-changes-e574bc396aaa)
 
 # Open source libraries
 - [OpenRewrite: rewrite](https://github.com/openrewrite/rewrite) (Java)
