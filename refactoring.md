@@ -26,6 +26,12 @@
 - [The Art of Refactoring](https://www.youtube.com/watch?v=sxSc4UqtqQA) - Joshua Kerievsky, 2016
 - [Workflows of Refactoring](https://www.youtube.com/watch?v=vqEg37e4Mkw) - Martin Fowler, OOP2014
 
+# Kent Beck: SB Changes article
+> there are two kinds of changes — behavior changes and structure changes.
+> Always be making one kind of change or the other, but never both at the same time.
+
+source: [SB Changes](https://medium.com/@kentbeck_7670/bs-changes-e574bc396aaa)
+
 # Open source libraries
 - [OpenRewrite: rewrite](https://github.com/openrewrite/rewrite) (Java)
 - [scalafix](https://github.com/scalacenter/scalafix) (Scala)
