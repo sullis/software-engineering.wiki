@@ -51,6 +51,7 @@
 - [kubernetes-client-java](https://github.com/kubernetes-client/java/tree/master/.github/workflows)
 - [munit](https://github.com/scalameta/munit/tree/master/.github/workflows)
 - [guardrail](https://github.com/twilio/guardrail/tree/master/.github/workflows)
+- [okhttp](https://github.com/square/okhttp/tree/master/.github/workflows)
 - [sonarqube](https://github.com/SonarSource/sonarqube/tree/master/.github/workflows)
 - [Apache Spark](https://github.com/apache/spark/tree/master/.github/workflows)
 - [Apache Pulsar](https://github.com/apache/pulsar/tree/master/.github/workflows)
