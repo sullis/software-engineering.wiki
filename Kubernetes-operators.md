@@ -1,4 +1,5 @@
 
+- [datadog-operator](https://github.com/DataDog/datadog-operator)
 - [java-operator-sdk](https://github.com/ContainerSolutions/java-operator-sdk)
 - [abstract-operator](https://github.com/jvm-operators/abstract-operator) (Java)
 - [freya](https://github.com/novakov-alexey/freya) (Scala)
