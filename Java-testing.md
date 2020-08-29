@@ -68,6 +68,7 @@
 - [wiremock](https://github.com/tomakehurst/wiremock)
 - [database-rider](https://github.com/database-rider/database-rider)
 - [ArchUnit](https://github.com/TNG/ArchUnit)
+- [ConcurrentUnit](https://github.com/jhalterman/concurrentunit)
 - [checkerframework](https://github.com/typetools/checker-framework)
 - [Arquillian](http://arquillian.org/)
 - [test-retry-gradle-plugin](https://github.com/gradle/test-retry-gradle-plugin)
