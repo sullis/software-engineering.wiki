@@ -4,6 +4,7 @@
 - [Apache Commons Collections](https://commons.apache.org/proper/commons-collections/)
 - [Guava Collections](https://github.com/google/guava/wiki/CollectionUtilitiesExplained)
 - [Vavr Collections](https://www.vavr.io/vavr-docs/)
+- [cyclops](https://github.com/aol/cyclops)
 - [HPPC](https://github.com/carrotsearch/hppc)
 - [FastTuple](https://github.com/boundary/fasttuple)
 - [pcollections](https://github.com/hrldcpr/pcollections)
