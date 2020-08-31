@@ -47,6 +47,7 @@
 - [spinnaker](https://github.com/spinnaker/kork/tree/master/.github/workflows)
 - [testcontainers-java](https://github.com/testcontainers/testcontainers-java/tree/master/.github/workflows)
 - [assertj-core](https://github.com/joel-costigliola/assertj-core/tree/main/.github/workflows)
+- [terraform-cdk](https://github.com/hashicorp/terraform-cdk/tree/master/.github/workflows)
 - [jenkinsci](https://github.com/jenkinsci/checks-api-plugin/tree/master/.github/workflows)
 - [kubernetes-client-java](https://github.com/kubernetes-client/java/tree/master/.github/workflows)
 - [munit](https://github.com/scalameta/munit/tree/master/.github/workflows)
