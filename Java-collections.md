@@ -11,9 +11,9 @@
 - [FastUtil](https://github.com/vigna/fastutil)
 
 Presentations
-- [Scala collections](https://www.youtube.com/watch?v=NW5h8d_ZyOs) - Martin Odersky at Big Data Scala 2015
+- [Scala collections](https://www.youtube.com/watch?v=NW5h8d_ZyOs) (Martin Odersky at Big Data Scala 2015)
 - [Collections.compare(JDK, Eclipse, Guava, Apache)](https://www.youtube.com/watch?v=hWwbPguayNA)
 - [Java Evolution of Eclipse Collections](https://www.youtube.com/watch?v=CW3kWD-tqo0)
-- [Implementing the Scala 2.13 collections](https://www.youtube.com/watch?v=L1lxZ1LBuGI)
+- [Implementing the Scala 2.13 collections](https://www.youtube.com/watch?v=L1lxZ1LBuGI) (Stefan Zeiger at Scala Days Lausanne 2019)
 
 
