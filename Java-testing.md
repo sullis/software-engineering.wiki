@@ -40,6 +40,7 @@
 # Java libraries
 - [junit5](https://github.com/junit-team/junit5)
 - [junit4](https://github.com/junit-team/junit4)
+- [convert-junit4-to-junit5](https://github.com/junit-pioneer/convert-junit4-to-junit5)
 - [mockito](https://github.com/mockito/mockito)
 - [mockito-junit-jupiter](https://github.com/mockito/mockito/blob/release/3.x/subprojects/junit-jupiter/src/main/java/org/mockito/junit/jupiter/MockitoExtension.java)
 - [mockito-scala](https://github.com/mockito/mockito-scala)
