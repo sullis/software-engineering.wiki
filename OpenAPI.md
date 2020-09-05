@@ -25,8 +25,7 @@
 # Diff tools
 - [Azure openapi diff](https://github.com/Azure/openapi-diff) (TypeScript)
 - [Atlassian openapi-diff](https://bitbucket.org/atlassian/openapi-diff/src/master/README.md) (TypeScript)
-- [openapi-diff quen2404](https://github.com/quen2404/openapi-diff) (Java library)
-- [openapi-diff joschi](https://github.com/joschi/openapi-diff) (Java library)
+- [openapi-diff](https://github.com/OpenAPITools/openapi-diff) (Java library)
 - [openapi-diff-java](https://github.com/sullis/openapi-diff-java) (Java library)
 - [Swagger::Diff](https://github.com/civisanalytics/swagger-diff) (Ruby)
 
