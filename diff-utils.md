@@ -5,5 +5,7 @@
 * [dep-tree-diff](https://github.com/wildfly/dep-tree-diff)
 * [dep-tree-diff-action](https://github.com/wildfly/dep-tree-diff-action)
 * [diffx](https://github.com/softwaremill/diffx) (Scala)
+* [OpenDiffy](https://github.com/opendiffy/diffy)
+
 
 
