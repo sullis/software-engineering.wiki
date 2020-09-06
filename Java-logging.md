@@ -3,6 +3,7 @@
 - [slf4j](https://slf4j.org)
 - [logback](http://logback.qos.ch/)
 - [log4j v2](https://logging.apache.org/log4j/2.x/)
+- [Chronicle-Logger](https://github.com/OpenHFT/Chronicle-Logger)
 - [Google flogger](https://github.com/google/flogger)
 - [terse-logback](https://github.com/tersesystems/terse-logback)
 - [rewrite-logging](https://github.com/openrewrite/rewrite-logging)
