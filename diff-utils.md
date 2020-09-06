@@ -4,6 +4,7 @@
 * [zjsonpatch](https://github.com/flipkart-incubator/zjsonpatch)
 * [dep-tree-diff](https://github.com/wildfly/dep-tree-diff)
 * [dep-tree-diff-action](https://github.com/wildfly/dep-tree-diff-action)
+* [japicmp](https://github.com/siom79/japicmp) (diff two jar files)
 * [diffx](https://github.com/softwaremill/diffx) (Scala)
 * [OpenDiffy](https://github.com/opendiffy/diffy)
 
