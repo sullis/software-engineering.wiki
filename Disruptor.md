@@ -3,6 +3,7 @@
 - [LMAX Exchange Disruptor](https://lmax-exchange.github.io/disruptor/)
 - [Wikipedia: Disruptor](https://en.wikipedia.org/wiki/Disruptor_(software))
 - [disruptor in Log4j2](https://logging.apache.org/log4j/2.x/manual/async.html)
+- [High performance event publishing with Disruptor](https://medium.com/@pvub/high-performance-event-publishing-with-disruptor-9d4d88fcfbc8)
 
 # Code
 - [LMAX disruptor](https://github.com/LMAX-Exchange/disruptor)
