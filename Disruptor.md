@@ -11,6 +11,7 @@
 - [disruptor_benchmark](https://github.com/conversant/disruptor_benchmark)
 
 # Presentations
+- [Understanding the Disruptor](https://www.youtube.com/watch?v=DCdGlxBbKU4) (JAX London 2011)
 - [Concurrent Programming with the Disruptor](https://www.youtube.com/watch?v=eTeWxZvlCZ8) (Trisha Gee, 2013)
 
 # Other resources
