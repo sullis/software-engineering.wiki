@@ -10,6 +10,9 @@
 - [Conversant disruptor](https://github.com/conversant/disruptor)
 - [disruptor_benchmark](https://github.com/conversant/disruptor_benchmark)
 
+# Presentations
+- [Concurrent Programming with the Disruptor](https://www.youtube.com/watch?v=eTeWxZvlCZ8) (Trisha Gee, 2013)
+
 # Other resources
 - [Google Group](https://groups.google.com/g/lmax-disruptor)
 
