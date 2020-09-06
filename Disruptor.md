@@ -9,4 +9,8 @@
 - [Conversant disruptor](https://github.com/conversant/disruptor)
 - [disruptor_benchmark](https://github.com/conversant/disruptor_benchmark)
 
+# Other resources
+- [Disruptor Google Group](https://groups.google.com/g/lmax-disruptor)
+
+
 
