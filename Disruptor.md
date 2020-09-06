@@ -10,7 +10,7 @@
 - [disruptor_benchmark](https://github.com/conversant/disruptor_benchmark)
 
 # Other resources
-- [Disruptor Google Group](https://groups.google.com/g/lmax-disruptor)
+- [Google Group](https://groups.google.com/g/lmax-disruptor)
 
 
 
