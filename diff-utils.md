@@ -7,6 +7,8 @@
 * [japicmp](https://github.com/siom79/japicmp) (diff two jar files)
 * [diffx](https://github.com/softwaremill/diffx) (Scala)
 * [OpenDiffy](https://github.com/opendiffy/diffy)
+* [zipdiff](http://zipdiff.sourceforge.net/)
+
 
 
 
