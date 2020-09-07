@@ -11,6 +11,7 @@
 - [disruptor_benchmark](https://github.com/conversant/disruptor_benchmark)
 
 # Presentations
+- [Adventures with concurrent programming in Java](https://www.youtube.com/watch?v=929OrIvbW18) (Martin Thompson, DevoxxUK 2016)
 - [Disruptor 3.0](https://www.youtube.com/watch?v=2Be_Lqa35Y0) (Michael Barker, YOW! 2013)
 - [Concurrent Programming with the Disruptor](https://www.youtube.com/watch?v=eTeWxZvlCZ8) (Trisha Gee, 2013)
 - [Understanding the Disruptor](https://www.youtube.com/watch?v=DCdGlxBbKU4) (JAX London 2011)
