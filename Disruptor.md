@@ -11,9 +11,10 @@
 - [disruptor_benchmark](https://github.com/conversant/disruptor_benchmark)
 
 # Presentations
-- [LMAX Disruptor](https://www.infoq.com/presentations/LMAX/) (Martin Thompson, QCon SF 2010)
-- [Understanding the Disruptor](https://www.youtube.com/watch?v=DCdGlxBbKU4) (JAX London 2011)
+- [Disruptor 3.0](https://www.youtube.com/watch?v=2Be_Lqa35Y0) (Michael Barker, YOW! 2013)
 - [Concurrent Programming with the Disruptor](https://www.youtube.com/watch?v=eTeWxZvlCZ8) (Trisha Gee, 2013)
+- [Understanding the Disruptor](https://www.youtube.com/watch?v=DCdGlxBbKU4) (JAX London 2011)
+- [LMAX Disruptor](https://www.infoq.com/presentations/LMAX/) (Martin Thompson, QCon SF 2010)
 
 # Other resources
 - [LMAX Google Group](https://groups.google.com/g/lmax-disruptor)
