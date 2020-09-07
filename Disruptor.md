@@ -10,6 +10,7 @@
 - [Conversant disruptor](https://github.com/conversant/disruptor)
 - [disruptor_benchmark](https://github.com/conversant/disruptor_benchmark)
 - [disruptor-benchmarks](https://github.com/mikeb01/disruptor-benchmarks)
+- [Real-Logic benchmarks](https://github.com/real-logic/benchmarks)
 
 # Presentations
 - [Adventures with concurrent programming in Java](https://www.youtube.com/watch?v=929OrIvbW18) (Martin Thompson, DevoxxUK 2016)
