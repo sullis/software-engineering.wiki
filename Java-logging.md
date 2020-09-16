@@ -33,4 +33,5 @@
 - [Blindsight Benchmarks](https://tersesystems.github.io/blindsight/performance/benchmarks.html)
 - [Chronicle Logger benchmark](https://github.com/OpenHFT/Chronicle-Logger/tree/master/benchmark)
 - [log4j2 benchmark](https://logging.apache.org/log4j/2.x/performance.html)
+- [logback benchmarking](https://blog.overops.com/how-to-instantly-improve-your-java-logging-with-7-logback-tweaks/)
 
