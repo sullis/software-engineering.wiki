@@ -4,3 +4,7 @@
 * https://github.com/melix/jmh-gradle-plugin
 * https://github.com/ktoso/sbt-jmh
 
+# JMH examples
+* [Lo4J2PerfTest](https://github.com/OpenHFT/Chronicle-Logger/blob/master/benchmark/src/main/java/net/openhft/Lo4J2PerfTest.java)
+
+
