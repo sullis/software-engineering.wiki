@@ -6,6 +6,7 @@
 * https://github.com/ktoso/sbt-jmh
 
 # JMH examples
+* [java-json-benchmark](https://github.com/fabienrenaud/java-json-benchmark)
 * [debezium-microbenchmark](https://github.com/debezium/debezium/tree/master/debezium-microbenchmark)
 * [String concat benchmark](https://github.com/gunnarmorling/concatbenchmark)
 * [Lo4J2PerfTest](https://github.com/OpenHFT/Chronicle-Logger/blob/master/benchmark/src/main/java/net/openhft/Lo4J2PerfTest.java)
