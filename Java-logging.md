@@ -6,6 +6,7 @@
 - [Chronicle-Logger](https://github.com/OpenHFT/Chronicle-Logger)
 - [Google flogger](https://github.com/google/flogger)
 - [terse-logback](https://github.com/tersesystems/terse-logback)
+- [tinylog](https://github.com/pmwmedia/tinylog)
 - [rewrite-logging](https://github.com/openrewrite/rewrite-logging)
 - [blitz4j](https://github.com/Netflix/blitz4j)
 - [logback-throttling-appender](https://github.com/dropwizard/logback-throttling-appender)
