@@ -40,6 +40,7 @@
 # Java libraries
 - [junit5](https://github.com/junit-team/junit5)
 - [junit4](https://github.com/junit-team/junit4)
+- [rewrite-testing-frameworks](https://github.com/openrewrite/rewrite-testing-frameworks)
 - [convert-junit4-to-junit5](https://github.com/junit-pioneer/convert-junit4-to-junit5)
 - [mockito](https://github.com/mockito/mockito)
 - [mockito-junit-jupiter](https://github.com/mockito/mockito/blob/release/3.x/subprojects/junit-jupiter/src/main/java/org/mockito/junit/jupiter/MockitoExtension.java)
@@ -72,7 +73,6 @@
 - [database-rider](https://github.com/database-rider/database-rider)
 - [ArchUnit](https://github.com/TNG/ArchUnit)
 - [ConcurrentUnit](https://github.com/jhalterman/concurrentunit)
-- [rewrite-testing-frameworks](https://github.com/openrewrite/rewrite-testing-frameworks)
 - [checkerframework](https://github.com/typetools/checker-framework)
 - [Arquillian](http://arquillian.org/)
 - [test-retry-gradle-plugin](https://github.com/gradle/test-retry-gradle-plugin)
