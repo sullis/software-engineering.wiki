@@ -55,6 +55,7 @@
 - [rest-assured](https://github.com/rest-assured/rest-assured)
 - [assertj-core](https://github.com/joel-costigliola/assertj-core)
 - [assertj-db](https://github.com/assertj/assertj-db)
+- [assertj-vavr](https://github.com/assertj/assertj-vavr)
 - [assertj-assertions-generator](https://github.com/assertj/assertj-assertions-generator)
 - [hamcrest](https://github.com/hamcrest/JavaHamcrest)
 - [Google Truth](https://github.com/google/truth)
