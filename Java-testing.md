@@ -72,6 +72,7 @@
 - [database-rider](https://github.com/database-rider/database-rider)
 - [ArchUnit](https://github.com/TNG/ArchUnit)
 - [ConcurrentUnit](https://github.com/jhalterman/concurrentunit)
+- [rewrite-testing-frameworks](https://github.com/openrewrite/rewrite-testing-frameworks)
 - [checkerframework](https://github.com/typetools/checker-framework)
 - [Arquillian](http://arquillian.org/)
 - [test-retry-gradle-plugin](https://github.com/gradle/test-retry-gradle-plugin)
