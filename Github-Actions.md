@@ -62,3 +62,4 @@
 - [datadog](https://github.com/DataDog/dd-trace-java/tree/master/.github/workflows)
 - [NewRelic Java Agent](https://github.com/newrelic/newrelic-java-agent/tree/main/.github/workflows)
 - [jkube](https://github.com/eclipse/jkube/tree/master/.github/workflows)
+- [vavr](https://github.com/vavr-io/vavr/tree/master/.github/workflows)
