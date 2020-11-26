@@ -60,12 +60,5 @@
 - [ArgoCD](https://github.com/argoproj/argo-cd/tree/master/.github/workflows)
 - [argo-rollouts](https://github.com/argoproj/argo-rollouts/tree/master/.github/workflows)
 - [datadog](https://github.com/DataDog/dd-trace-java/tree/master/.github/workflows)
+- [NewRelic Java Agent](https://github.com/newrelic/newrelic-java-agent/tree/main/.github/workflows)
 - [jkube](https://github.com/eclipse/jkube/tree/master/.github/workflows)
-
-
-
-
-
-
-
-
