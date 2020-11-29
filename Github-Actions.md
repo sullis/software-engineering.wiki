@@ -65,3 +65,4 @@
 - [vavr](https://github.com/vavr-io/vavr/tree/master/.github/workflows)
 - [Scala3](https://github.com/lampepfl/dotty/tree/master/.github/workflows)
 - [equalsverifier](https://github.com/jqno/equalsverifier/tree/main/.github/workflows)
+- [scoverage](https://github.com/scoverage/scalac-scoverage-plugin/tree/master/.github/workflows)
