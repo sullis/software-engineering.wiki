@@ -1,7 +1,7 @@
 # Benefits:
 - enforced process
 - compliance
-- safety
+- safety (guardrails)
 - repeatability
 - consistency
 - reduce cognitive load
