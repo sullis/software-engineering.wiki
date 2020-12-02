@@ -6,6 +6,7 @@
 - consistency
 - reduce cognitive load
 - audit trail
+- automated rollbacks
 
 
 # Presentations
