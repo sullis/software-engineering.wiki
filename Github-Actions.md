@@ -68,3 +68,4 @@
 - [equalsverifier](https://github.com/jqno/equalsverifier/tree/main/.github/workflows)
 - [scoverage](https://github.com/scoverage/scalac-scoverage-plugin/tree/master/.github/workflows)
 - [Twilio TaskRouter.js](https://github.com/twilio/twilio-taskrouter.js/tree/master/.github/workflows)
+- [dropwizard-metrics](https://github.com/dropwizard/metrics/tree/release/4.1.x/.github/workflows)
