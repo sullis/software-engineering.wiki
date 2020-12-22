@@ -41,6 +41,7 @@
 - [git](https://github.com/git/git/tree/master/.github/workflows)
 - [netty](https://github.com/netty/netty/tree/4.1/.github/workflows)
 - [junit5](https://github.com/junit-team/junit5/tree/main/.github/workflows)
+- [mockito](https://github.com/mockito/mockito/tree/release/3.x/.github/workflows)
 - [eclipse-collections](https://github.com/eclipse/eclipse-collections/tree/master/.github/workflows)
 - [swagger-core](https://github.com/swagger-api/swagger-core/tree/master/.github/workflows)
 - [dropwizard](https://github.com/dropwizard/dropwizard/tree/master/.github/workflows)
