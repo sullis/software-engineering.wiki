@@ -15,6 +15,7 @@
 - [Continuous Delivery for Legacy Code](https://www.youtube.com/watch?v=AaexmSPQVpU) - Richard Gross, BuildStuff 2019
 - [Continuous Delivery at Spotify](https://www.youtube.com/watch?v=1nJb_c-wTK4) - Slava Kalmykov, January 2020
 - [Continuous Delivery of Data](https://www.youtube.com/watch?v=T3NBYb1r2hk) - Dave Farley, GOTO Night 2020
+- [Build a Spinnaker pipeline in highly regulated bank environment](https://www.youtube.com/watch?v=9cHVFY8fnfQ) - AbdulBasit Kabir, Spinnaker Summit 2020
 
 # Articles
 - [AWS: Automating safe, hands-off deployments](https://aws.amazon.com/builders-library/automating-safe-hands-off-deployments/) - Clare Liguori
