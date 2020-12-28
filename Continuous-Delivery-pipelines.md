@@ -1,4 +1,5 @@
 # Benefits:
+- automated change management
 - enforced process
 - compliance
 - safety (guardrails)
@@ -8,6 +9,11 @@
 - audit trail
 - automated rollbacks
 
+# Usage
+- continuous delivery of application code
+- continuous delivery of infrastructure
+- continuous delivery of data
+- continuous delivery of database schema management
 
 # Presentations
 - [CI/CD in Light Speed with K8s and Argo CD](https://www.youtube.com/watch?v=OdzH82VpMwI) - Intuit, KubeCon North America 2018
