@@ -12,3 +12,4 @@
 * [Lo4J2PerfTest](https://github.com/OpenHFT/Chronicle-Logger/blob/master/benchmark/src/main/java/net/openhft/Lo4J2PerfTest.java)
 * [camel-jmh](https://github.com/apache/camel/tree/master/tests/camel-jmh)
 * [HikariCP-benchmark](https://github.com/brettwooldridge/HikariCP-benchmark)
+* [RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap/tree/master/jmh)
