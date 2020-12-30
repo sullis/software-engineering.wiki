@@ -12,6 +12,10 @@
 - [disruptor-benchmarks](https://github.com/mikeb01/disruptor-benchmarks)
 - [Real-Logic benchmarks](https://github.com/real-logic/benchmarks)
 
+# Usage
+- [logstash-logback-encoder](https://github.com/logstash/logstash-logback-encoder/blob/master/pom.xml)
+- [log4j2](https://github.com/apache/logging-log4j2/blob/master/pom.xml)
+
 # Presentations
 - [Adventures with concurrent programming in Java](https://www.youtube.com/watch?v=929OrIvbW18) (Martin Thompson, DevoxxUK 2016)
 - [Disruptor 3.0](https://www.youtube.com/watch?v=2Be_Lqa35Y0) (Michael Barker, YOW! 2013)
