@@ -37,6 +37,7 @@
 
 # Projects that use GitHub Actions
 - [Ruby on Rails](https://github.com/rails/rails/tree/master/.github/workflows)
+- [redis](https://github.com/redis/redis/tree/unstable/.github/workflows)
 - [rust-lang](https://blog.rust-lang.org/inside-rust/2020/07/23/rust-ci-is-moving-to-github-actions.html)
 - [git](https://github.com/git/git/tree/master/.github/workflows)
 - [netty](https://github.com/netty/netty/tree/4.1/.github/workflows)
