@@ -71,3 +71,6 @@
 - [scoverage](https://github.com/scoverage/scalac-scoverage-plugin/tree/master/.github/workflows)
 - [Twilio TaskRouter.js](https://github.com/twilio/twilio-taskrouter.js/tree/master/.github/workflows)
 - [dropwizard-metrics](https://github.com/dropwizard/metrics/tree/release/4.1.x/.github/workflows)
+- [haproxy](https://github.com/haproxy/haproxy/tree/master/.github/workflows)
+- [opentelemetry-java](https://github.com/open-telemetry/opentelemetry-java/tree/main/.github/workflows)
+
