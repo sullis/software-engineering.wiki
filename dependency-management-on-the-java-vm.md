@@ -12,6 +12,7 @@
 * [sbt-updates](https://github.com/rtimush/sbt-updates)
 * [sbt-explicit-dependencies](https://github.com/cb372/sbt-explicit-dependencies)
 * [dependency-tree-diff](https://github.com/JakeWharton/dependency-tree-diff) (Gradle)
+* [dep-tree-diff](https://github.com/wildfly/dep-tree-diff) (Maven)
 
 # OWASP tools
 * [DependencyTrack](https://github.com/DependencyTrack/dependency-track)
