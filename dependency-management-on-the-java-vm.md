@@ -11,6 +11,7 @@
 * [Dependency Management plugin for Gradle](https://docs.spring.io/dependency-management-plugin/docs/current/reference/html/)
 * [sbt-updates](https://github.com/rtimush/sbt-updates)
 * [sbt-explicit-dependencies](https://github.com/cb372/sbt-explicit-dependencies)
+* [dependency-tree-diff](https://github.com/JakeWharton/dependency-tree-diff)
 
 # OWASP tools
 * [DependencyTrack](https://github.com/DependencyTrack/dependency-track)
