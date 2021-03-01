@@ -85,6 +85,7 @@
 - [ScalaTest](https://www.scalatest.org/) (Scala)
 - [ScalaCheck](https://www.scalacheck.org/) (Scala)
 - [munit](https://github.com/scalameta/munit) (Scala)
+- [circe-golden](https://github.com/circe/circe-golden) (Scala)
 
 # Articles
 - [custom fluent assertions with AssertJ](https://blog.tratif.com/2018/01/16/custom-fluent-assertions-with-assertj/)
