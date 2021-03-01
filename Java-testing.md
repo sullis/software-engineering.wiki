@@ -51,6 +51,7 @@
 - [JsonUnit](https://github.com/lukas-krecan/JsonUnit)
 - [JSONAssert](https://github.com/skyscreamer/JSONassert)
 - [pitest](https://pitest.org/)
+- [junit-quickcheck](https://github.com/pholser/junit-quickcheck)
 - [Karate-DSL](https://github.com/intuit/karate)
 - [cucumber-jvm](https://github.com/cucumber/cucumber-jvm)
 - [rest-assured](https://github.com/rest-assured/rest-assured)
