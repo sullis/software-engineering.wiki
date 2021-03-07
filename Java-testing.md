@@ -2,6 +2,7 @@
 
 - [Effective Unit Testing](https://www.youtube.com/watch?v=fr1E9aVnBxw) - Elliotte Rusty Harold
 - [Testing Legacy Code](https://www.youtube.com/watch?v=cjxXv0eifhY) - Elliotte Rusty Harold
+- [10 simple rules for writing great testcases](https://www.youtube.com/watch?v=n6Nde8TgB2Y) - Steve Poole and Stuart Marks, Devoxx 2017
 - [Using Developer Testing to Boost the Quality of Your Code](https://www.youtube.com/watch?v=pUmW3oHzmZQ) - Alexander Tarlinder, GeeCON 2018
 - [Writing Awesome Unit Tests](https://www.youtube.com/watch?v=F8Gc8Nwf0yk) - Jeroen Mols, Devoxx Belgium 2018
 - [Cleaner tests with Mockito 2](https://www.youtube.com/watch?v=Rl7g0duuDkU) - Szczepan Faber
