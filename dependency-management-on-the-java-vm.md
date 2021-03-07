@@ -51,6 +51,7 @@
 * [Why Open Source Dependencies Are Your Blind Spot?](https://resources.whitesourcesoftware.com/blog-whitesource/why-open-source-dependencies-are-your-blind-spot)
 
 # Videos
+* [Taming Java Dependencies in 70+ GCP Client Libraries](https://www.youtube.com/watch?v=FsnY-BdgA8M) (Devnexus 2021 Stephanie Wang)
 * [Dependency Hell](https://www.youtube.com/watch?v=VNqmHJtItCs) - Mike McGarr (Netflix)
 * [Taming Dependency Hell](https://www.infoq.com/presentations/microservices-dependencies/) - Mike Bryzek
 * [Surviving Dependency Hell with Maven](https://www.youtube.com/watch?v=oQNpMSyge84) - Robert Scholte and Ray Tsang, JNation 2020
