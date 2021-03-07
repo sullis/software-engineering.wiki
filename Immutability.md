@@ -9,7 +9,7 @@
 - [Refactoring to Immutability](https://www.youtube.com/watch?v=APUCMSPiNh4) - Kevlin Henney (2018)
 - [Immutable collections](https://www.youtube.com/watch?v=E1RXMCQ7k9g) - Paul Sandoz (2017)
 - [Immutable collections](https://www.youtube.com/watch?v=pUXeNAeyY34) - Michael Steindorfer (2016)
-- [Pure Functions and Immutable Objects](https://www.youtube.com/watch?v=M-sDjNOAn_Y) DevNexus 2021
+- [Pure Functions and Immutable Objects](https://www.youtube.com/watch?v=M-sDjNOAn_Y) (DevNexus 2021)
 
 # Java tutorial
 - [immutable objects](https://docs.oracle.com/javase/tutorial/essential/concurrency/immutable.html)
