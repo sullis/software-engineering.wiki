@@ -13,6 +13,7 @@
 Presentations
 - [Collections Refueled](https://www.youtube.com/watch?v=tzsbjloUdf4) (Stuart Marks, Oracle Code One, 2018)
 - [Collections Corner Cases](https://www.youtube.com/watch?v=OXdm5BzQ8mI) (Stuart Marks, Devoxx 2019)
+- [Java Collections: The Force Awakens](https://www.youtube.com/watch?v=b8YX45ymAeE) (Devoxx 2016)
 - [Scala collections](https://www.youtube.com/watch?v=NW5h8d_ZyOs) (Martin Odersky at Big Data Scala 2015)
 - [Collections.compare(JDK, Eclipse, Guava, Apache)](https://www.youtube.com/watch?v=hWwbPguayNA)
 - [Java Evolution of Eclipse Collections](https://www.youtube.com/watch?v=CW3kWD-tqo0)
