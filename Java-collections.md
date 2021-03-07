@@ -11,7 +11,7 @@
 - [FastUtil](https://github.com/vigna/fastutil)
 
 Presentations
-- [Collections Refueled](https://www.youtube.com/watch?v=LI8rpkOGU3c) (Stuart Marks, Devoxx 2017)
+- [Collections Refueled](https://www.youtube.com/watch?v=tzsbjloUdf4) (Stuart Marks, Oracle Code One, 2018)
 - [Collections Corner Cases](https://www.youtube.com/watch?v=OXdm5BzQ8mI) (Stuart Marks, Devoxx 2019)
 - [Scala collections](https://www.youtube.com/watch?v=NW5h8d_ZyOs) (Martin Odersky at Big Data Scala 2015)
 - [Collections.compare(JDK, Eclipse, Guava, Apache)](https://www.youtube.com/watch?v=hWwbPguayNA)
