@@ -74,4 +74,5 @@
 - [dropwizard-metrics](https://github.com/dropwizard/metrics/tree/release/4.1.x/.github/workflows)
 - [haproxy](https://github.com/haproxy/haproxy/tree/master/.github/workflows)
 - [opentelemetry-java](https://github.com/open-telemetry/opentelemetry-java/tree/main/.github/workflows)
+- [Netflix Zuul](https://github.com/Netflix/zuul/tree/master/.github/workflows)
 
