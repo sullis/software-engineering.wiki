@@ -1,4 +1,7 @@
 # Benefits:
+- visibility
+- feedback
+- control
 - automated change management
 - enforced process
 - compliance
