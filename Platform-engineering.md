@@ -5,6 +5,7 @@
 - [Managing Internal Platform Teams](https://www.infoq.com/news/2020/08/fournier-internal-platform/) - Camille Fournier
 - [Kubernetes is not your platform](https://www.infoq.com/presentations/kubernetes-adoption-foundation/)
 - [How to build a PAAS for 1500 engineers](https://srvaroa.github.io/paas/infrastructure/platform/kubernetes/cloud/2020/01/02/talk-how-to-build-a-paas-for-1500-engineers.html)
+- [Why you should build a platform](https://kislayverma.com/platform-thinking/why-you-should-build-a-platform/)
 - [The Golden Rule of Platforms](https://kislayverma.com/platform-thinking/the-golden-rule-of-platforms/)
 - [Investing in technical infrastructure](https://lethain.com/srecon-emea-2019/) - Will Larson
 
