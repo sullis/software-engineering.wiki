@@ -12,6 +12,9 @@
 - [Managing Your Platform as a Product](https://www.youtube.com/watch?v=d8UEYNFrvjk) - Scott Shaw, ThoughtWorks Talks Tech, December 2017
 - [Nuts and Bolts of growing a platform team](https://www.youtube.com/watch?v=Q5rPCSV74O8) -  Stacy Gorelik, July 2018
 - [Platform engineering 101](https://www.youtube.com/watch?v=zZstr-bl95w) - Sander Knape, Skyworkz
+- [What a Platform Engineering team can contribute to the end‐to‐end customer journey](https://www.youtube.com/watch?v=n2UnOT4DQrw) - Jeanie Zheng, GoDaddy
+
+
 
 
 
