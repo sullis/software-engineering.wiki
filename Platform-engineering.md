@@ -11,6 +11,7 @@
 - [Investing in technical infrastructure](https://lethain.com/srecon-emea-2019/) - Will Larson
 - [Managing Your Platform as a Product](https://www.youtube.com/watch?v=d8UEYNFrvjk) - Scott Shaw, ThoughtWorks Talks Tech, December 2017
 - [Nuts and Bolts of growing a platform team](https://www.youtube.com/watch?v=Q5rPCSV74O8) -  Stacy Gorelik, July 2018
+- [Platform engineering 101](https://www.youtube.com/watch?v=zZstr-bl95w) - Sander Knape, Skyworkz
 
 
 
