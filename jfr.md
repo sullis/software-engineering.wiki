@@ -5,3 +5,5 @@
 
 ## Presentations
 - [How We Use JDK Flight Recorder at New Relic](https://www.youtube.com/watch?v=qW13jF8SbsQ) - March 11,  2021
+- [Inside Java: JDK Flight Recorder](https://www.youtube.com/watch?v=WjUFyDZgeuI) - February 2021
+- [Continuous Monitoring with JDK Flight Recorder](https://www.youtube.com/watch?v=plYESjZ12hM) - September 2020
