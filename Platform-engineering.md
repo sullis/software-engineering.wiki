@@ -7,6 +7,7 @@
 - [How to build a PAAS for 1500 engineers](https://srvaroa.github.io/paas/infrastructure/platform/kubernetes/cloud/2020/01/02/talk-how-to-build-a-paas-for-1500-engineers.html)
 - [Why you should build a platform](https://kislayverma.com/platform-thinking/why-you-should-build-a-platform/)
 - [The Golden Rule of Platforms](https://kislayverma.com/platform-thinking/the-golden-rule-of-platforms/)
+- [APIs are not platforms](https://kislayverma.com/platform-thinking/apis-are-not-platforms/)
 - [Investing in technical infrastructure](https://lethain.com/srecon-emea-2019/) - Will Larson
 
 
