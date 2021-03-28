@@ -9,5 +9,7 @@
 - [The Golden Rule of Platforms](https://kislayverma.com/platform-thinking/the-golden-rule-of-platforms/)
 - [APIs are not platforms](https://kislayverma.com/platform-thinking/apis-are-not-platforms/)
 - [Investing in technical infrastructure](https://lethain.com/srecon-emea-2019/) - Will Larson
+- [Managing Your Platform as a Product](https://www.youtube.com/watch?v=d8UEYNFrvjk) - Scott Shaw - ThoughtWorks Talks Tech, December 2017
+
 
 
