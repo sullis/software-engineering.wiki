@@ -1,4 +1,4 @@
-# Java Flight Recorder (JFR)
+# JDK Flight Recorder (JFR)
 
 ## Open source projects
 - [jfrunit](https://github.com/moditect/jfrunit)
