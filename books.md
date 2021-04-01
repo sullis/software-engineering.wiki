@@ -7,6 +7,7 @@
 - [Building Secure and Reliable Systems](https://static.googleusercontent.com/media/landing.google.com/en//sre/static/pdf/Building_Secure_and_Reliable_Systems.pdf) - Heather Adkins et al (Google)
 - [Software Architect Elevator](https://www.oreilly.com/library/view/the-software-architect/9781492077534/) - Gregor Hohpe
 - [Fundamentals of Software Architecture](https://www.oreilly.com/library/view/fundamentals-of-software/9781492043447/) - Mark Richards and Neal Ford
+- [Chaos Engineering](https://www.oreilly.com/library/view/chaos-engineering/9781492043850/) - by Casey Rosenthal, Nora Jones
 
 # 2019
 - [Pragmatic Programmer, 20th Anniversary Edition](https://pragprog.com/titles/tpp20/) - David Thomas, Andrew Hunt
