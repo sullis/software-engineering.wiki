@@ -1,3 +1,7 @@
+# 2021
+- [Software Design for Flexibility](https://mitpress.mit.edu/books/software-design-flexibility) - By Chris Hanson and Gerald Jay Sussman
+- [Staff Engineer](https://lethain.com/staff-engineer/) - Will Larson
+
 # 2020
 - [Software Engineering at Google](https://www.oreilly.com/library/view/software-engineering-at/9781492082781/) - Titus Winters, Tom Manshreck, Hyrum Wright
 - [Building Secure and Reliable Systems](https://static.googleusercontent.com/media/landing.google.com/en//sre/static/pdf/Building_Secure_and_Reliable_Systems.pdf) - Heather Adkins et al (Google)
