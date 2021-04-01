@@ -1,5 +1,5 @@
 # 2021
-- [Software Design for Flexibility](https://mitpress.mit.edu/books/software-design-flexibility) - By Chris Hanson and Gerald Jay Sussman
+- [Software Design for Flexibility](https://mitpress.mit.edu/books/software-design-flexibility) - Chris Hanson and Gerald Jay Sussman
 - [Staff Engineer](https://lethain.com/staff-engineer/) - Will Larson
 
 # 2020
