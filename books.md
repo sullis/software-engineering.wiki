@@ -1,6 +1,8 @@
 # 2021
 - [Software Design for Flexibility](https://mitpress.mit.edu/books/software-design-flexibility) - Chris Hanson and Gerald Jay Sussman
 - [Staff Engineer](https://lethain.com/staff-engineer/) - Will Larson
+- [Understanding Distributed Systems](https://www.amazon.com/Understanding-Distributed-Systems-distributed-applications/dp/1838430202/) - Roberto Vitillo
+
 
 # 2020
 - [Software Engineering at Google](https://www.oreilly.com/library/view/software-engineering-at/9781492082781/) - Titus Winters, Tom Manshreck, Hyrum Wright
