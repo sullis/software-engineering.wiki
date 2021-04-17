@@ -4,4 +4,6 @@
 - [Slack WebSockets: HAProxy to Envoy Proxy](https://www.youtube.com/watch?v=douKdQRgDEQ) - Hussein Nasser, April 2021
 - [Migrating Millions of Concurrent Websockets to Envoy](https://slack.engineering/migrating-millions-of-concurrent-websockets-to-envoy/) - Slack Engineering, March 2021
 - [Lethain: Migrations](https://lethain.com/migrations/) - Will Larson blog, April 2018
+- [Grand migration](https://lethain.com/grand-migration/) - Will Larson blog, August 2020
+
 
