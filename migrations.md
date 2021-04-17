@@ -10,6 +10,8 @@
 - [Etsy: migrating a monolith to the cloud](https://www.youtube.com/watch?v=d5mzY_sFmDQ) - Keyur Govande, Etsy, SRECon 2019
 - [Dropbox migration to gRPC](https://dropbox.tech/infrastructure/courier-dropbox-migration-to-grpc) - January 2019
 - [Migrations under production load at Soundcloud](https://www.youtube.com/watch?v=ZMxakAXB-nE) - Vilde Opsal, SoundCloud, SREcon18 Europe
+- [Building Resilience in Production Migrations at Netflix](https://www.infoq.com/presentations/netflix-migration-resilience/) - Sangeeta Handa, QCon SF 2018
+
 
 
 
