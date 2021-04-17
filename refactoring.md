@@ -43,6 +43,7 @@ source: [SB Changes](https://medium.com/@kentbeck_7670/bs-changes-e574bc396aaa)
 
 # Articles
 - [Refactoring Large Haskell Codebases Using Facebook Retrie](https://www.infoq.com/news/2020/07/retrie-haskell-refactoring-tool/)
+- [Source code rejuvenation](https://s3.amazonaws.com/systemsandpapers/papers/sofsem10.pdf)
 
 # Books
 - [Refactoring - 2nd edition](https://martinfowler.com/books/refactoring.html) - Martin Fowler
