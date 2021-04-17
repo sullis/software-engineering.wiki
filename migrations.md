@@ -7,5 +7,7 @@
 - [Grand migration](https://lethain.com/grand-migration/) - Will Larson blog, August 2020
 - [Migrations at Stripe](https://www.youtube.com/watch?v=OFjvJmS_uDo) - Will Larson, QCon SF 2018
 - [Elegant Puzzle book review](https://blog.pragmaticengineer.com/an-elegant-puzzle-book-review/)
+- [Etsy: migrating a monolith to the cloud](https://www.youtube.com/watch?v=d5mzY_sFmDQ) - Keyur Govande, Etsy, SRECon 2019
+
 
 
