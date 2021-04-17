@@ -3,4 +3,5 @@
 - [ActiveMQ migration at Bench](https://medium.com/bench-engineering/from-activemq-to-amazon-mq-why-and-how-we-moved-to-awss-managed-solution-afeba3ea7e23) - January 2019
 - [Slack WebSockets: HAProxy to Envoy Proxy](https://www.youtube.com/watch?v=douKdQRgDEQ) - Hussein Nasser, April 2021
 - [Migrating Millions of Concurrent Websockets to Envoy](https://slack.engineering/migrating-millions-of-concurrent-websockets-to-envoy/) - Slack Engineering, March 2021
+- [Lethain: Migrations](https://lethain.com/migrations/) - Will Larson blog, April 2018
 
