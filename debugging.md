@@ -1,6 +1,7 @@
 # Articles
 - [When debugging, your attitude matters](https://jvns.ca/blog/debugging-attitude-matters/) - Julia Evans
 - [What does debugging a program look like?](https://jvns.ca/blog/2019/06/23/a-few-debugging-resources/) - Julia Evans
+- [debugging puzzles](https://jvns.ca/blog/2021/04/16/notes-on-debugging-puzzles/) - Julia Evans
 - [How to debug](https://blog.regehr.org/archives/199) - John Regehr
 - [Debugging tactics](https://twitter.com/acloudguru/status/1080859143282536448) - Twitter @acloudguru
 - [debugging poster](http://debuggingrules.com/?page_id=40) - Dave Agans
