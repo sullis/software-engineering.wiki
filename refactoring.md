@@ -32,7 +32,7 @@ source: [SB Changes](https://medium.com/@kentbeck_7670/bs-changes-e574bc396aaa)
 - [Distributed Refactoring at Netflix](https://youtu.be/k_mPS_1JpXM?t=1608) - Mike McGarr, Gradle Summit 2017
 - [The Art of Refactoring](https://www.youtube.com/watch?v=sxSc4UqtqQA) - Joshua Kerievsky, 2016
 - [Workflows of Refactoring](https://www.youtube.com/watch?v=vqEg37e4Mkw) - Martin Fowler, OOP2014
-- [Refactoring Code With the Standard Library](https://www.youtube.com/watch?v=9USGh4Uy-xQ) - PyCon Australia 2018
+- [Refactoring Code With the Standard Library](https://www.youtube.com/watch?v=9USGh4Uy-xQ) - John Reese, PyCon Australia 2018
 
 # Open source libraries
 - [OpenRewrite: rewrite](https://github.com/openrewrite/rewrite) (Java)
