@@ -43,6 +43,8 @@ source: [SB Changes](https://medium.com/@kentbeck_7670/bs-changes-e574bc396aaa)
 
 # Articles
 - [Refactoring Large Haskell Codebases Using Facebook Retrie](https://www.infoq.com/news/2020/07/retrie-haskell-refactoring-tool/)
+
+# Academic Papers
 - [Source code rejuvenation](https://s3.amazonaws.com/systemsandpapers/papers/sofsem10.pdf)
 - [Refactoring Support for Class Library Migration](https://researcher.watson.ibm.com/researcher/files/us-ftip/oopsla2005.pdf) at [OOPSLA 2005](http://www.oopsla.org/2005/ShowEvent.do?id=20)
 - [Refactoring References for Library Migration](https://courses.cs.washington.edu/courses/cse590n/10au/kapur-oopsla-2010.pdf) at OOPSLA 2010
@@ -50,4 +52,3 @@ source: [SB Changes](https://medium.com/@kentbeck_7670/bs-changes-e574bc396aaa)
 # Books
 - [Refactoring - 2nd edition](https://martinfowler.com/books/refactoring.html) - Martin Fowler
 - [Refactoring - Ruby Edition](https://www.oreilly.com/library/view/refactoring-ruby-edition/9780321603968/)
-
