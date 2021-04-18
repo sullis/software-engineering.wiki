@@ -33,6 +33,9 @@ source: [SB Changes](https://medium.com/@kentbeck_7670/bs-changes-e574bc396aaa)
 - [The Art of Refactoring](https://www.youtube.com/watch?v=sxSc4UqtqQA) - Joshua Kerievsky, 2016
 - [Workflows of Refactoring](https://www.youtube.com/watch?v=vqEg37e4Mkw) - Martin Fowler, OOP2014
 - [Refactoring Code With the Standard Library](https://www.youtube.com/watch?v=9USGh4Uy-xQ) - John Reese, PyCon Australia 2018
+- [Clang based refactoring](https://www.youtube.com/watch?v=JPnN2c2odNY) - CppCon 2019
+- [So, you inherited a large code base...](https://www.youtube.com/watch?v=B2XtqVZcSdM) - CppCon 2017
+
 
 # Open source libraries
 - [OpenRewrite: rewrite](https://github.com/openrewrite/rewrite) (Java)
