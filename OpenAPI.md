@@ -7,6 +7,7 @@
 
 # Presentations
 
+- [Introduction to OpenAPI 3.1](https://www.youtube.com/watch?v=Sflpzh_cAcA) - Darrel Miller, February 2021
 - [OpenAPI and Java](https://speakerdeck.com/sullis/openapi-and-java-portland-2019-12-10) - Portland Java User Group, December 2019
 - [MicroProfile OpenAPI - code first or design first?](https://www.youtube.com/watch?v=vnCuFk1Ayqs) - EclipseCon Europe 2019
 - [Intro to OpenAPI](https://www.youtube.com/watch?v=s9u3mXQZbXI) - Lorna Jane Mitchell, GOTO Copenhagen 2019
