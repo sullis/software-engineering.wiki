@@ -53,6 +53,7 @@ source: [SB Changes](https://medium.com/@kentbeck_7670/bs-changes-e574bc396aaa)
 - [Refactoring Support for Class Library Migration](https://researcher.watson.ibm.com/researcher/files/us-ftip/oopsla2005.pdf) at [OOPSLA 2005](http://www.oopsla.org/2005/ShowEvent.do?id=20)
 - [Refactoring References for Library Migration](https://courses.cs.washington.edu/courses/cse590n/10au/kapur-oopsla-2010.pdf) at OOPSLA 2010
 - [How do APIs evolve? A story of refactoring](http://dig.cs.illinois.edu/papers/JSME_API_Evolution.pdf) - Journal of Software Maintenance 2006
+- [Toward Automatic Upgrading of Component-Based Applications](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.102.886&rep=rep1&type=pdf) 
 
 # Books
 - [Refactoring - 2nd edition](https://martinfowler.com/books/refactoring.html) - Martin Fowler
