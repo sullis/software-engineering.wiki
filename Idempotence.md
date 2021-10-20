@@ -1,0 +1,2 @@
+- https://en.wikipedia.org/wiki/Idempotence
+- https://stripe.com/docs/api/idempotent_requests
