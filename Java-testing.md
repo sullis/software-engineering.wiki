@@ -80,7 +80,7 @@
 - [test-retry-gradle-plugin](https://github.com/gradle/test-retry-gradle-plugin)
 - [mockserver](https://github.com/mock-server/mockserver)
 - [livestub](https://github.com/softwaremill/livestub) (Scala)
-- [Square mockwebserver](https://square.github.io/okhttp/4.x/mockwebserver/okhttp3.mockwebserver/)
+- [Square mockwebserver](https://square.github.io/okhttp/#mockwebserver)
 - [servirtium-java](https://github.com/servirtium/servirtium-java)
 - [vavr-test](https://github.com/vavr-io/vavr-test)
 - [spring-cloud-contract](https://github.com/spring-cloud/spring-cloud-contract)
