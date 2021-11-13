@@ -75,7 +75,7 @@
 - [haproxy](https://github.com/haproxy/haproxy/tree/master/.github/workflows)
 - [opentelemetry-java](https://github.com/open-telemetry/opentelemetry-java/tree/main/.github/workflows)
 - [Netflix Zuul](https://github.com/Netflix/zuul/tree/master/.github/workflows)
-- [containerd](https://github.com/containerd/containerd/tree/master/.github/workflows)
+- [containerd](https://github.com/containerd/containerd/tree/main/.github/workflows)
 - [debezium](https://github.com/debezium/debezium/tree/main/.github/workflows)
 
 
