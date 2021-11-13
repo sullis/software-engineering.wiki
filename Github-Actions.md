@@ -72,6 +72,7 @@
 - [equalsverifier](https://github.com/jqno/equalsverifier/tree/main/.github/workflows)
 - [scoverage](https://github.com/scoverage/scalac-scoverage-plugin/tree/master/.github/workflows)
 - [Twilio TaskRouter.js](https://github.com/twilio/twilio-taskrouter.js/tree/master/.github/workflows)
+- [Twilio Java](https://github.com/twilio/twilio-java/tree/main/.github/workflows)
 - [haproxy](https://github.com/haproxy/haproxy/tree/master/.github/workflows)
 - [opentelemetry-java](https://github.com/open-telemetry/opentelemetry-java/tree/main/.github/workflows)
 - [Netflix Zuul](https://github.com/Netflix/zuul/tree/master/.github/workflows)
