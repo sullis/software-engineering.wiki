@@ -6,6 +6,7 @@
 * [Vavr Future](https://github.com/vavr-io/vavr/blob/master/src/main/java/io/vavr/concurrent/Future.java)
 * [Spotify completable-futures](https://github.com/spotify/completable-futures)
 * [Guava Futures](https://guava.dev/releases/30.0-jre/api/docs/com/google/common/util/concurrent/Futures.html)
+* [Futuristic](https://github.com/julman99/futuristic)
 
 # Scala
 * [scala.concurrent.Future](https://www.scala-lang.org/api/current/scala/concurrent/Future.html)
