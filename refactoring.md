@@ -9,6 +9,10 @@
 
 [[images/refactoring/refactoring-pragmatic-programmer1.png]]
 
+### Simpsons meme
+
+[[images/refactoring/refactoring-simpsons.jpg]]
+
 ## Kent Beck: "Make the change easy, then make the easy change"
 
 [[images/refactoring/refactoring-tweet-kent-beck-september-2012.png]]
